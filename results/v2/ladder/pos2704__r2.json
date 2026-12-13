@@ -1,0 +1,60 @@
+{
+  "name": "pos2704",
+  "components": [
+    "poseidonChain"
+  ],
+  "params": {
+    "hashes": 2704
+  },
+  "round": 2,
+  "seed": 2026228,
+  "rows": 32775,
+  "nominalDomainLog2": 16,
+  "compileMs": 21429.7,
+  "compilePeakMB": 1952.9,
+  "processMaxRssMB": 3570,
+  "proveMs": [
+    15771.2,
+    13969.1,
+    16178.9,
+    16510.2,
+    12628.2
+  ],
+  "environment": {
+    "captured_at": "2026-12-13T16:52:45.934Z",
+    "hostname_hash": "f504f60f",
+    "platform": "darwin",
+    "os_release": "25.5.0",
+    "os_product": "26.5.2",
+    "arch": "arm64",
+    "cpu_model": "Apple M5 Pro",
+    "logical_cpus": 15,
+    "available_parallelism": 15,
+    "total_mem_gb": 24,
+    "hw_model": "Mac17,9",
+    "perf_levels": [
+      "5",
+      "10"
+    ],
+    "power_source": "Now drawing from 'AC Power'",
+    "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "node_version": "v22.23.1",
+    "o1js_version": "1.9.1",
+    "uv_threadpool_size": null,
+    "harness": "config-runner",
+    "spec": {
+      "name": "pos2704",
+      "components": [
+        "poseidonChain"
+      ],
+      "params": {
+        "hashes": 2704
+      },
+      "n": 5,
+      "warmups": 1,
+      "seed": 2026228,
+      "out": "results/v2/ladder",
+      "round": 2
+    }
+  }
+}

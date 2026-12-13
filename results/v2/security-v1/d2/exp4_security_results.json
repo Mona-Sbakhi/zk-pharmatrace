@@ -1,0 +1,98 @@
+[
+  {
+    "attack": "Wrong Verification Key",
+    "mechanism": "Verify a real, valid proof from ProgramX against ProgramY’s (structurally different circuit) verification key",
+    "expected": "Rejected",
+    "result": "Rejected ✅",
+    "passed": true,
+    "detail": "verify() returned false for the mismatched key, as required"
+  },
+  {
+    "attack": "Tampered Commitment",
+    "mechanism": "Submit commitment != Poseidon(real fields) to verifyCommitment()",
+    "expected": "Rejected",
+    "result": "Rejected ✅",
+    "passed": true,
+    "detail": "Field.assertEquals(): 28667694494989767676830501020134630443803957622113378664750217385749919767751 != 28667694494989767676830501020134630443803957622113378664750217385749919767752"
+  },
+  {
+    "attack": "Past / Stale Expiry Slot",
+    "mechanism": "expirySlot derived from a past expiryDate, passed to verifyCommitmentAndExpiry()",
+    "expected": "Rejected",
+    "result": "Rejected ✅",
+    "passed": true,
+    "detail": "UInt32.assertLessThan: expected 0 < 0"
+  },
+  {
+    "attack": "Unauthorized Manufacturer",
+    "mechanism": "Real ARCOS record whose actual manufacturer is outside the authorized Merkle tree, submitted with a mismatched witness",
+    "expected": "Rejected",
+    "result": "Rejected ✅",
+    "passed": true,
+    "detail": "Field.assertEquals(): 21374790160343401140243984974742179697045193439315641741530813332765644062262 != 5895456484701436007170058832824167338603354359145712401110663227555041805317"
+  },
+  {
+    "attack": "Unauthorized Root Update",
+    "mechanism": "Non-owner account calls updateManufacturerRoot() and signs with its own key",
+    "expected": "Rejected",
+    "result": "Rejected ✅",
+    "passed": true,
+    "detail": "Transaction verification failed: Cannot update field 'incrementNonce' because permission for this field is 'Signature', but the required authorization was not provided or is invalid.\n        \n\n"
+  },
+  {
+    "attack": "Manufacturer / Wallet Mismatch",
+    "mechanism": "Submit an authorized manufacturerId + its valid Merkle witness, but sign with a different wallet",
+    "expected": "Rejected",
+    "result": "Rejected ✅",
+    "passed": true,
+    "detail": "Field.assertEquals(): 18680298857075712354528763389167172297099769846461972409215400956828731722001 != 5895456484701436007170058832824167338603354359145712401110663227555041805317"
+  },
+  {
+    "attack": "Replay (Double-Spend)",
+    "mechanism": "Resubmit the exact same commitment+nonce (same nullifier) to verifyFull()",
+    "expected": "Rejected",
+    "result": "Rejected ✅",
+    "passed": true,
+    "detail": "Field.assertEquals(): 22731122946631793544306773678309960639073656601863129978322145324846701682624 != 208525676377770990152043678580608193320466912014553581286978736242799124007"
+  },
+  {
+    "attack": "Stale Witness",
+    "mechanism": "nullifierWitness computed against an outdated root, used after the on-chain root moved",
+    "expected": "Rejected",
+    "result": "Rejected ✅",
+    "passed": true,
+    "detail": "Field.assertEquals(): 22731122946631793544306773678309960639073656601863129978322145324846701682624 != 208525676377770990152043678580608193320466912014553581286978736242799124007"
+  },
+  {
+    "attack": "CID / Ciphertext Substitution",
+    "mechanism": "Submit a genuine commitment/proof-input set with ciphertextHash/cidDigest swapped for a different real payload’s values, to verifyFull()",
+    "expected": "Rejected",
+    "result": "Rejected ✅",
+    "passed": true,
+    "detail": "Field.assertEquals(): 22731943994635913949541288843565947097874823846755752851300577299648640596565 != 20374743516944080503620203880404542812235108803916058394791974537237131581268"
+  },
+  {
+    "attack": "Wrong Encryption Key",
+    "mechanism": "Decrypt real AES-256-GCM ciphertext with an incorrect key",
+    "expected": "Decryption Failed Securely",
+    "result": "Decryption Failed Securely ✅",
+    "passed": true,
+    "detail": "Unsupported state or unable to authenticate data"
+  },
+  {
+    "attack": "Wrong Authentication Tag",
+    "mechanism": "Decrypt with correct key/IV but a single-bit-flipped GCM auth tag",
+    "expected": "Decryption Failed Securely",
+    "result": "Decryption Failed Securely ✅",
+    "passed": true,
+    "detail": "Unsupported state or unable to authenticate data"
+  },
+  {
+    "attack": "Integer Boundary (UInt64 Overflow)",
+    "mechanism": "Construct UInt64.from(2^64) and expect the range-check to reject rather than silently wrap",
+    "expected": "Rejected",
+    "result": "Rejected ✅",
+    "passed": true,
+    "detail": "UInt64: Expected number between 0 and 2^64 - 1, got 18446744073709551616"
+  }
+]

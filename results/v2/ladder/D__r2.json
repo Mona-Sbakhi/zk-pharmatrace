@@ -1,0 +1,71 @@
+{
+  "name": "D",
+  "components": [
+    "commitV2",
+    "expiry",
+    "authSig",
+    "registry",
+    "threshold",
+    "encrypt"
+  ],
+  "params": {},
+  "round": 2,
+  "seed": 2026235,
+  "rows": 3671,
+  "nominalDomainLog2": 12,
+  "compileMs": 5802.4,
+  "compilePeakMB": 811.8,
+  "processMaxRssMB": 1356.5,
+  "proveMs": [
+    11258.8,
+    11368.4,
+    10164.8,
+    10345.3,
+    11254.3,
+    10224.4,
+    10419.4,
+    10679.2,
+    10967.9,
+    11289.5
+  ],
+  "environment": {
+    "captured_at": "2026-12-13T17:05:18.659Z",
+    "hostname_hash": "f504f60f",
+    "platform": "darwin",
+    "os_release": "25.5.0",
+    "os_product": "26.5.2",
+    "arch": "arm64",
+    "cpu_model": "Apple M5 Pro",
+    "logical_cpus": 15,
+    "available_parallelism": 15,
+    "total_mem_gb": 24,
+    "hw_model": "Mac17,9",
+    "perf_levels": [
+      "5",
+      "10"
+    ],
+    "power_source": "Now drawing from 'AC Power'",
+    "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "node_version": "v22.23.1",
+    "o1js_version": "1.9.1",
+    "uv_threadpool_size": null,
+    "harness": "config-runner",
+    "spec": {
+      "name": "D",
+      "components": [
+        "commitV2",
+        "expiry",
+        "authSig",
+        "registry",
+        "threshold",
+        "encrypt"
+      ],
+      "params": {},
+      "n": 10,
+      "warmups": 1,
+      "seed": 2026235,
+      "out": "results/v2/ladder",
+      "round": 2
+    }
+  }
+}

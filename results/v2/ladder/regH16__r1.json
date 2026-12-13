@@ -1,0 +1,60 @@
+{
+  "name": "regH16",
+  "components": [
+    "registryOnly"
+  ],
+  "params": {
+    "registryHeight": 16
+  },
+  "round": 1,
+  "seed": 2026102,
+  "rows": 1333,
+  "nominalDomainLog2": 11,
+  "compileMs": 6858.1,
+  "compilePeakMB": 793.3,
+  "processMaxRssMB": 1202.6,
+  "proveMs": [
+    12964.9,
+    12975.6,
+    11575.7,
+    12294.3,
+    11935.6
+  ],
+  "environment": {
+    "captured_at": "2026-12-13T14:31:41.797Z",
+    "hostname_hash": "f504f60f",
+    "platform": "darwin",
+    "os_release": "25.5.0",
+    "os_product": "26.5.2",
+    "arch": "arm64",
+    "cpu_model": "Apple M5 Pro",
+    "logical_cpus": 15,
+    "available_parallelism": 15,
+    "total_mem_gb": 24,
+    "hw_model": "Mac17,9",
+    "perf_levels": [
+      "5",
+      "10"
+    ],
+    "power_source": "Now drawing from 'AC Power'",
+    "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "node_version": "v22.23.1",
+    "o1js_version": "1.9.1",
+    "uv_threadpool_size": null,
+    "harness": "config-runner",
+    "spec": {
+      "name": "regH16",
+      "components": [
+        "registryOnly"
+      ],
+      "params": {
+        "registryHeight": 16
+      },
+      "n": 5,
+      "warmups": 1,
+      "seed": 2026102,
+      "out": "results/v2/ladder",
+      "round": 1
+    }
+  }
+}

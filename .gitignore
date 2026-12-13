@@ -22,3 +22,21 @@ desktop.ini
 # results/ and results_*/ — this only excludes ad-hoc local test runs)
 results/tmp/
 *.local.json
+
+# Python environment for analysis/
+analysis/.venv/
+
+# LaTeX build artifacts
+*.aux
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+!results/**/*.log
+*.out
+*.synctex.gz
+missfont.log
+paper/diffbuild/latexdiff.err
+
+# Watchdog/resume test with fabricated timings (never analysed)
+scratch/fakeres/

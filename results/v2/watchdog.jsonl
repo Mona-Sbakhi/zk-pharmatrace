@@ -1,0 +1,6 @@
+{"at":"2026-12-13T16:06:54.954Z","cmd":"node experiments/v2/abc-interleaved.js 102 2 results/v2/abc 20","event":"stall","attempt":1,"silentSec":305}
+{"at":"2026-12-13T16:06:55.118Z","cmd":"node experiments/v2/abc-interleaved.js 102 2 results/v2/abc 20","event":"restart","nextAttempt":2}
+{"at":"2026-12-13T16:09:28.023Z","cmd":"node experiments/v2/abc-interleaved.js 102 2 results/v2/abc 20","event":"completed-after-restart","attempt":2,"code":0}
+{"at":"2026-12-13T17:42:15.907Z","cmd":"node experiments/v2/abc-interleaved.js 103 3 results/v2/abc 20","event":"stall","attempt":1,"silentSec":300}
+{"at":"2026-12-13T17:42:16.125Z","cmd":"node experiments/v2/abc-interleaved.js 103 3 results/v2/abc 20","event":"restart","nextAttempt":2}
+{"at":"2026-12-13T17:44:25.224Z","cmd":"node experiments/v2/abc-interleaved.js 103 3 results/v2/abc 20","event":"completed-after-restart","attempt":2,"code":0}

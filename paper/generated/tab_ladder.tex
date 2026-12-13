@@ -1,0 +1,19 @@
+\begin{tabular}{l r c r r r r}
+\toprule
+Configuration & Rows & $\lceil\log_2\rceil$ & Compile (s) & Peak RSS (MB) & Median [IQR] (ms) & vs.\ T \\
+\midrule
+Trivial (read+write) & 314 & 9 & 3.8 & 1,266 & 10,988 [9,893, 11,223] & 1.00$\times$ \\
+\midrule
+A: commitment & 438 & 9 & 3.5 & 1,218 & 9,132 [8,698, 9,882] & 0.83$\times$ \\
+B: A + expiry & 468 & 9 & 3.5 & 1,256 & 9,758 [8,819, 10,096] & 0.89$\times$ \\
+B + wallet-bound auth ($h_a{=}8$) & 969 & 10 & 4.6 & 1,413 & 10,915 [10,522, 11,236] & 0.99$\times$ \\
+B + MerkleMap nullifier (256 levels) & 10,430 & 14 & 7.4 & 1,960 & 11,264 [11,000, 11,931] & 1.03$\times$ \\
+C: B + auth + MerkleMap nullifier & 10,932 & 14 & 8.6 & 1,996 & 11,588 [11,017, 12,940] & 1.05$\times$ \\
+\midrule
+B$'$: v2 commitment + expiry & 463 & 9 & 3.7 & 1,271 & 10,091 [9,765, 11,216] & 0.92$\times$ \\
+B$'$ + private signature auth & 1,071 & 11 & 5.8 & 1,355 & 11,073 [10,656, 11,326] & 1.01$\times$ \\
++ event registry (IMM, $h{=}32$) & 2,997 & 12 & 5.5 & 1,412 & 11,075 [10,060, 11,572] & 1.01$\times$ \\
++ suspicious-order flag & 3,192 & 12 & 5.5 & 1,462 & 11,473 [10,525, 11,672] & 1.04$\times$ \\
+D: + verifiable encryption & 3,671 & 12 & 5.7 & 1,374 & 10,602 [10,315, 11,189] & 0.96$\times$ \\
+\bottomrule
+\end{tabular}

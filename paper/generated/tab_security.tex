@@ -1,0 +1,25 @@
+\begin{tabular}{l l l l c}
+\toprule
+ID & Scenario & Expected outcome & Stopped at & Pass \\
+\midrule
+S01 & Valid event from an enrolled reporter & accepted; regulator decrypts and recomputes the commitment & -- & 5/5 \\
+S02 & Same event re-reported with fresh nonce and randomness & registry non-membership fails & proof construction & 5/5 \\
+S03 & Resubmission of an accepted transaction & account precondition fails & submission & 5/5 \\
+S04 & Key not in the authorization tree & membership fails & proof construction & 5/5 \\
+S05 & Enrolled leaf index, attacker's key & membership fails & proof construction & 5/5 \\
+S06 & Enrolled key, different nullifier key & leaf binds $nk$ & proof construction & 5/5 \\
+S07 & Valid signature over another message & signature check fails & proof construction & 5/5 \\
+S08 & Expiry in the past & expiry check fails & proof construction & 5/5 \\
+S09 & Expiry date and slot disagree & date--slot binding fails & proof construction & 5/5 \\
+S10 & Threshold changed by the reporter & threshold-tree path fails & proof construction & 5/5 \\
+S11 & Quantity above threshold & accepted and flagged on chain & -- & 5/5 \\
+S12 & Ciphertext under a non-regulator key & key equality fails & proof construction & 5/5 \\
+S13 & Different ciphertext uploaded off-chain & digest differs from on-chain value & public data & 5/5 \\
+S14 & One byte of the proof altered & proof verification fails & submission & 5/5 \\
+S15a & Root update without regulator signature & authorization fails & submission & 5/5 \\
+S15b & Root update without operator signature & authorization fails & submission & 5/5 \\
+S15c & Root update naming an impostor regulator & regulator key check fails & proof construction & 5/5 \\
+S16 & Two honest reports against the same state & second rejected; accepted after re-proving & submission & 5/5 \\
+S17 & Quantity $\geq 2^{64}$ & range check fails & proof construction & 5/5 \\
+\bottomrule
+\end{tabular}

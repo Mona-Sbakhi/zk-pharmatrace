@@ -1,0 +1,251 @@
+{
+  "seed": 5,
+  "n": 20,
+  "trials": [
+    {
+      "trial": 0,
+      "warmup": true,
+      "dataset": 1,
+      "recordIndex": 1244,
+      "constructMs": 8.3,
+      "proveMs": 0.2,
+      "signSendMs": 54.9,
+      "totalMs": 63.5
+    },
+    {
+      "trial": 1,
+      "warmup": true,
+      "dataset": 1,
+      "recordIndex": 212,
+      "constructMs": 6.9,
+      "proveMs": 0.1,
+      "signSendMs": 53.6,
+      "totalMs": 60.6
+    },
+    {
+      "trial": 2,
+      "warmup": false,
+      "dataset": 1,
+      "recordIndex": 76,
+      "constructMs": 6.9,
+      "proveMs": 0.1,
+      "signSendMs": 53,
+      "totalMs": 60
+    },
+    {
+      "trial": 3,
+      "warmup": false,
+      "dataset": 1,
+      "recordIndex": 685,
+      "constructMs": 6.7,
+      "proveMs": 0.2,
+      "signSendMs": 52.5,
+      "totalMs": 59.4
+    },
+    {
+      "trial": 4,
+      "warmup": false,
+      "dataset": 1,
+      "recordIndex": 1785,
+      "constructMs": 6.4,
+      "proveMs": 0.1,
+      "signSendMs": 52.5,
+      "totalMs": 59
+    },
+    {
+      "trial": 5,
+      "warmup": false,
+      "dataset": 1,
+      "recordIndex": 1797,
+      "constructMs": 6.5,
+      "proveMs": 0.1,
+      "signSendMs": 51.4,
+      "totalMs": 58
+    },
+    {
+      "trial": 6,
+      "warmup": false,
+      "dataset": 1,
+      "recordIndex": 1173,
+      "constructMs": 6.4,
+      "proveMs": 0.3,
+      "signSendMs": 51,
+      "totalMs": 57.7
+    },
+    {
+      "trial": 7,
+      "warmup": false,
+      "dataset": 1,
+      "recordIndex": 281,
+      "constructMs": 6.5,
+      "proveMs": 0.1,
+      "signSendMs": 51.3,
+      "totalMs": 57.9
+    },
+    {
+      "trial": 8,
+      "warmup": false,
+      "dataset": 1,
+      "recordIndex": 1476,
+      "constructMs": 6.5,
+      "proveMs": 0.1,
+      "signSendMs": 50.9,
+      "totalMs": 57.5
+    },
+    {
+      "trial": 9,
+      "warmup": false,
+      "dataset": 1,
+      "recordIndex": 486,
+      "constructMs": 6.1,
+      "proveMs": 0.1,
+      "signSendMs": 50.5,
+      "totalMs": 56.7
+    },
+    {
+      "trial": 10,
+      "warmup": false,
+      "dataset": 1,
+      "recordIndex": 903,
+      "constructMs": 6.5,
+      "proveMs": 0.1,
+      "signSendMs": 51.3,
+      "totalMs": 57.9
+    },
+    {
+      "trial": 11,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 1084,
+      "constructMs": 6.5,
+      "proveMs": 0.1,
+      "signSendMs": 50.8,
+      "totalMs": 57.4
+    },
+    {
+      "trial": 12,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 5064,
+      "constructMs": 6.4,
+      "proveMs": 0.1,
+      "signSendMs": 50,
+      "totalMs": 56.4
+    },
+    {
+      "trial": 13,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 3244,
+      "constructMs": 6.1,
+      "proveMs": 0.1,
+      "signSendMs": 49.9,
+      "totalMs": 56.1
+    },
+    {
+      "trial": 14,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 4109,
+      "constructMs": 6.2,
+      "proveMs": 0.1,
+      "signSendMs": 49.6,
+      "totalMs": 55.9
+    },
+    {
+      "trial": 15,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 4964,
+      "constructMs": 6.1,
+      "proveMs": 0.2,
+      "signSendMs": 49.4,
+      "totalMs": 55.7
+    },
+    {
+      "trial": 16,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 1640,
+      "constructMs": 6.1,
+      "proveMs": 0.1,
+      "signSendMs": 51.2,
+      "totalMs": 57.4
+    },
+    {
+      "trial": 17,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 766,
+      "constructMs": 6.4,
+      "proveMs": 0.1,
+      "signSendMs": 49.7,
+      "totalMs": 56.2
+    },
+    {
+      "trial": 18,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 2375,
+      "constructMs": 6.1,
+      "proveMs": 0.1,
+      "signSendMs": 49.6,
+      "totalMs": 55.8
+    },
+    {
+      "trial": 19,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 5285,
+      "constructMs": 6.1,
+      "proveMs": 0.1,
+      "signSendMs": 49.9,
+      "totalMs": 56.1
+    },
+    {
+      "trial": 20,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 5016,
+      "constructMs": 6.1,
+      "proveMs": 0.1,
+      "signSendMs": 49.5,
+      "totalMs": 55.7
+    },
+    {
+      "trial": 21,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 3107,
+      "constructMs": 6.1,
+      "proveMs": 0.1,
+      "signSendMs": 49.2,
+      "totalMs": 55.4
+    }
+  ],
+  "environment": {
+    "captured_at": "2026-12-13T17:59:20.103Z",
+    "hostname_hash": "f504f60f",
+    "platform": "darwin",
+    "os_release": "25.5.0",
+    "os_product": "26.5.2",
+    "arch": "arm64",
+    "cpu_model": "Apple M5 Pro",
+    "logical_cpus": 15,
+    "available_parallelism": 15,
+    "total_mem_gb": 24,
+    "hw_model": "Mac17,9",
+    "perf_levels": [
+      "5",
+      "10"
+    ],
+    "power_source": "Now drawing from 'AC Power'",
+    "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "node_version": "v22.23.1",
+    "o1js_version": "1.9.1",
+    "uv_threadpool_size": null,
+    "harness": "baseline-signature",
+    "seed": 5,
+    "n": 20
+  }
+}

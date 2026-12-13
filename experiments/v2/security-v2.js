@@ -234,6 +234,7 @@ const scenarios = {
 };
 
 fs.mkdirSync(OUT, { recursive: true });
+fs.writeFileSync(`${OUT}/security_trials.jsonl`, ''); // a watchdog restart reruns the suite from scratch
 const lines = [];
 for (let rep = 0; rep < R; rep++) {
   for (const [name, s] of Object.entries(scenarios)) {

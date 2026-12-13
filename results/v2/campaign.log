@@ -1,0 +1,1878 @@
+=== 2026-12-13T13:44:50Z environment
+{
+ "captured_at": "2026-12-13T13:44:50.947Z",
+ "hostname_hash": "f504f60f",
+ "platform": "darwin",
+ "os_release": "25.5.0",
+ "os_product": "26.5.2",
+ "arch": "arm64",
+ "cpu_model": "Apple M5 Pro",
+ "logical_cpus": 15,
+ "available_parallelism": 15,
+ "total_mem_gb": 24,
+ "hw_model": "Mac17,9",
+ "perf_levels": [
+  "5",
+  "10"
+ ],
+ "power_source": "Now drawing from 'AC Power'",
+ "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+ "node_version": "v22.23.1",
+ "o1js_version": "1.9.1",
+ "uv_threadpool_size": null
+}
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+=== 2026-12-13T13:44:51Z unit regression
+expiry unit regression: PASS
+=== 2026-12-13T13:44:51Z A/B/C session 1
+s1 #0 warm  A D1 prove=11071.7ms
+s1 #1 warm  B D2 prove=11355.9ms
+s1 #2 warm  C D1 prove=12529.9ms
+s1 #3 timed A D1 prove=10710.2ms
+s1 #4 timed B D1 prove=11383ms
+s1 #5 timed B D2 prove=10495.9ms
+s1 #6 timed C D2 prove=13275.9ms
+s1 #7 timed C D1 prove=12915.6ms
+s1 #8 timed B D1 prove=11271.8ms
+s1 #9 timed A D1 prove=11725.9ms
+s1 #10 timed C D1 prove=14029.1ms
+s1 #11 timed C D1 prove=12477.2ms
+s1 #12 timed C D2 prove=14184.9ms
+s1 #13 timed A D2 prove=11879.5ms
+s1 #14 timed A D1 prove=10162ms
+s1 #15 timed A D2 prove=11154.4ms
+s1 #16 timed A D2 prove=12024.5ms
+s1 #17 timed C D1 prove=12454ms
+s1 #18 timed A D1 prove=11202.9ms
+s1 #19 timed A D2 prove=11632.8ms
+s1 #20 timed B D2 prove=10548.5ms
+s1 #21 timed B D2 prove=10932.8ms
+s1 #22 timed A D1 prove=11875.3ms
+s1 #23 timed B D1 prove=11330.2ms
+s1 #24 timed C D2 prove=12479.3ms
+s1 #25 timed A D1 prove=12545.4ms
+s1 #26 timed B D2 prove=12476.4ms
+s1 #27 timed A D2 prove=12118.1ms
+s1 #28 timed C D2 prove=13523.7ms
+s1 #29 timed B D2 prove=11486.4ms
+s1 #30 timed C D1 prove=14110.5ms
+s1 #31 timed A D2 prove=11316.3ms
+s1 #32 timed A D1 prove=9669.8ms
+s1 #33 timed C D2 prove=14363.4ms
+s1 #34 timed C D2 prove=14677.7ms
+s1 #35 timed C D2 prove=14871.1ms
+s1 #36 timed C D1 prove=14247.6ms
+s1 #37 timed C D2 prove=15081ms
+s1 #38 timed A D1 prove=12747.8ms
+s1 #39 timed C D2 prove=14648.7ms
+s1 #40 timed A D1 prove=13043ms
+s1 #41 timed B D2 prove=12319.4ms
+s1 #42 timed B D1 prove=11986.9ms
+s1 #43 timed C D1 prove=13336.9ms
+s1 #44 timed A D2 prove=13047.3ms
+SCHNORR BACKTRACE:
+s1 #45 timed A D2 prove=12582.6ms
+s1 #46 timed C D2 prove=15193.4ms
+s1 #47 timed A D2 prove=12334.7ms
+s1 #48 timed B D1 prove=12861.3ms
+s1 #49 timed B D2 prove=12393.9ms
+s1 #50 timed A D1 prove=12027.7ms
+s1 #51 timed A D1 prove=13599.4ms
+s1 #52 timed A D1 prove=13039.1ms
+s1 #53 timed A D2 prove=12281.4ms
+s1 #54 timed C D2 prove=15710.8ms
+s1 #55 timed A D1 prove=12411.5ms
+s1 #56 timed B D2 prove=12408ms
+s1 #57 timed C D1 prove=14368.5ms
+s1 #58 timed B D1 prove=11968ms
+s1 #59 timed C D2 prove=12838.2ms
+s1 #60 timed B D2 prove=12846.9ms
+s1 #61 timed B D1 prove=11698.9ms
+s1 #62 timed A D2 prove=12625.9ms
+s1 #63 timed C D1 prove=14117.9ms
+s1 #64 timed B D1 prove=11650.3ms
+s1 #65 timed B D1 prove=12468.8ms
+s1 #66 timed C D1 prove=14435.1ms
+s1 #67 timed A D1 prove=11506.4ms
+s1 #68 timed A D2 prove=12094.5ms
+s1 #69 timed C D1 prove=14290.5ms
+s1 #70 timed B D2 prove=11482.6ms
+s1 #71 timed B D2 prove=12035.5ms
+s1 #72 timed C D1 prove=13810.3ms
+s1 #73 timed B D1 prove=12615.3ms
+s1 #74 timed A D1 prove=11759.2ms
+s1 #75 timed B D2 prove=12864.1ms
+s1 #76 timed B D2 prove=12232.4ms
+s1 #77 timed B D1 prove=12814.7ms
+s1 #78 timed A D2 prove=11599.7ms
+s1 #79 timed A D2 prove=12206.1ms
+s1 #80 timed B D1 prove=12893.5ms
+s1 #81 timed A D2 prove=12005ms
+s1 #82 timed B D1 prove=11612.7ms
+s1 #83 timed C D1 prove=14871.2ms
+s1 #84 timed A D1 prove=12512.3ms
+s1 #85 timed B D2 prove=11729.2ms
+s1 #86 timed B D1 prove=11628.7ms
+s1 #87 timed B D2 prove=11968.5ms
+s1 #88 timed B D1 prove=11396.4ms
+s1 #89 timed C D2 prove=14483.9ms
+s1 #90 timed C D2 prove=13766.2ms
+s1 #91 timed C D1 prove=14030.8ms
+s1 #92 timed B D2 prove=10988.7ms
+s1 #93 timed C D2 prove=14012.3ms
+s1 #94 timed C D1 prove=14573.6ms
+s1 #95 timed C D1 prove=13450.7ms
+s1 #96 timed C D2 prove=14053.8ms
+s1 #97 timed B D1 prove=11403.6ms
+s1 #98 timed C D1 prove=13009.3ms
+s1 #99 timed B D1 prove=10951.3ms
+s1 #100 timed C D2 prove=13592.1ms
+s1 #101 timed C D2 prove=14958.6ms
+s1 #102 timed A D1 prove=11975.2ms
+s1 #103 timed A D2 prove=11482.2ms
+s1 #104 timed C D1 prove=14382.7ms
+s1 #105 timed A D1 prove=11199.6ms
+s1 #106 timed A D2 prove=11796ms
+s1 #107 timed C D2 prove=13399ms
+s1 #108 timed C D2 prove=14006.3ms
+s1 #109 timed B D2 prove=11460.2ms
+s1 #110 timed C D1 prove=13884.5ms
+s1 #111 timed B D1 prove=10894.3ms
+s1 #112 timed A D1 prove=11257.3ms
+s1 #113 timed B D2 prove=11102.7ms
+s1 #114 timed B D1 prove=10983.9ms
+s1 #115 timed A D2 prove=10636ms
+s1 #116 timed A D2 prove=11417ms
+s1 #117 timed A D2 prove=11449ms
+s1 #118 timed A D1 prove=11497.8ms
+=== 2026-12-13T14:27:22Z environment
+{
+ "captured_at": "2026-12-13T14:27:22.487Z",
+ "hostname_hash": "f504f60f",
+ "platform": "darwin",
+ "os_release": "25.5.0",
+ "os_product": "26.5.2",
+ "arch": "arm64",
+ "cpu_model": "Apple M5 Pro",
+ "logical_cpus": 15,
+ "available_parallelism": 15,
+ "total_mem_gb": 24,
+ "hw_model": "Mac17,9",
+ "perf_levels": [
+  "5",
+  "10"
+ ],
+ "power_source": "Now drawing from 'AC Power'",
+ "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+ "node_version": "v22.23.1",
+ "o1js_version": "1.9.1",
+ "uv_threadpool_size": null
+}
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+=== 2026-12-13T14:27:22Z unit regression
+expiry unit regression: PASS
+=== 2026-12-13T14:27:22Z A/B/C session 1 (resume)
+s1 resuming segment 2 at order 119/123
+s1 seg2 #-1 warm  A D1 prove=11281ms
+s1 seg2 #-2 warm  B D2 prove=11206.7ms
+s1 seg2 #-3 warm  C D1 prove=13737.6ms
+s1 seg2 #119 timed C D1 prove=13019.8ms
+s1 seg2 #120 timed B D1 prove=9421.9ms
+s1 seg2 #121 timed B D2 prove=11268.9ms
+s1 seg2 #122 timed B D2 prove=11827.6ms
+=== 2026-12-13T14:29:23Z ladder+sweeps round 1
+[round 1] 1/39 pos2660
+pos2660 r1 warm 0 prove=14998.9ms
+pos2660 r1 timed 1 prove=14869.7ms
+pos2660 r1 timed 2 prove=16614.5ms
+pos2660 r1 timed 3 prove=16207.7ms
+pos2660 r1 timed 4 prove=16679.7ms
+pos2660 r1 timed 5 prove=15674ms
+[round 1] 2/39 regH16
+regH16 r1 warm 0 prove=13468.2ms
+regH16 r1 timed 1 prove=12964.9ms
+regH16 r1 timed 2 prove=12975.6ms
+regH16 r1 timed 3 prove=11575.7ms
+regH16 r1 timed 4 prove=12294.3ms
+regH16 r1 timed 5 prove=11935.6ms
+[round 1] 3/39 regH32
+regH32 r1 warm 0 prove=13301.6ms
+regH32 r1 timed 1 prove=12734.3ms
+regH32 r1 timed 2 prove=13541.4ms
+regH32 r1 timed 3 prove=13143.9ms
+regH32 r1 timed 4 prove=11884ms
+regH32 r1 timed 5 prove=12736.3ms
+[round 1] 4/39 C
+C r1 warm 0 prove=12825.2ms
+C r1 timed 1 prove=13143.9ms
+C r1 timed 2 prove=12535.5ms
+C r1 timed 3 prove=13834.5ms
+C r1 timed 4 prove=13795.6ms
+C r1 timed 5 prove=12142.2ms
+C r1 timed 6 prove=13118ms
+C r1 timed 7 prove=12931ms
+C r1 timed 8 prove=11504.1ms
+C r1 timed 9 prove=12637.7ms
+C r1 timed 10 prove=12966.7ms
+[round 1] 5/39 pos1339
+pos1339 r1 warm 0 prove=14244.7ms
+pos1339 r1 timed 1 prove=14417.9ms
+pos1339 r1 timed 2 prove=13916.9ms
+pos1339 r1 timed 3 prove=14460.1ms
+pos1339 r1 timed 4 prove=15258.7ms
+pos1339 r1 timed 5 prove=14853.2ms
+[round 1] 6/39 authH16
+authH16 r1 warm 0 prove=11238.1ms
+authH16 r1 timed 1 prove=10967.5ms
+authH16 r1 timed 2 prove=10860.9ms
+authH16 r1 timed 3 prove=11138.6ms
+authH16 r1 timed 4 prove=11546.9ms
+authH16 r1 timed 5 prove=10980.3ms
+[round 1] 7/39 authH20
+authH20 r1 warm 0 prove=11680.1ms
+authH20 r1 timed 1 prove=11203.1ms
+authH20 r1 timed 2 prove=10991.8ms
+authH20 r1 timed 3 prove=10874.7ms
+authH20 r1 timed 4 prove=10722.3ms
+authH20 r1 timed 5 prove=11842.6ms
+[round 1] 8/39 pos59
+pos59 r1 warm 0 prove=11683.6ms
+pos59 r1 timed 1 prove=10692.3ms
+pos59 r1 timed 2 prove=11158.6ms
+pos59 r1 timed 3 prove=12016.1ms
+pos59 r1 timed 4 prove=9566.8ms
+pos59 r1 timed 5 prove=11536.1ms
+[round 1] 9/39 D_B
+D_B r1 warm 0 prove=10933ms
+D_B r1 timed 1 prove=11186.5ms
+D_B r1 timed 2 prove=8104.5ms
+D_B r1 timed 3 prove=9878ms
+D_B r1 timed 4 prove=10612.7ms
+D_B r1 timed 5 prove=11426.3ms
+D_B r1 timed 6 prove=11519.1ms
+D_B r1 timed 7 prove=11076.5ms
+D_B r1 timed 8 prove=11303.8ms
+D_B r1 timed 9 prove=11993.1ms
+D_B r1 timed 10 prove=11599.7ms
+[round 1] 10/39 T
+T r1 warm 0 prove=12281.4ms
+T r1 timed 1 prove=11216.8ms
+T r1 timed 2 prove=11611.7ms
+T r1 timed 3 prove=11167.7ms
+T r1 timed 4 prove=11492.9ms
+T r1 timed 5 prove=11195.7ms
+T r1 timed 6 prove=11027.8ms
+T r1 timed 7 prove=11570.9ms
+T r1 timed 8 prove=11034.8ms
+T r1 timed 9 prove=11243.1ms
+T r1 timed 10 prove=11524.9ms
+[round 1] 11/39 C_auth
+C_auth r1 warm 0 prove=11567.5ms
+C_auth r1 timed 1 prove=11220.2ms
+C_auth r1 timed 2 prove=11282.7ms
+C_auth r1 timed 3 prove=10862.7ms
+C_auth r1 timed 4 prove=11868.6ms
+C_auth r1 timed 5 prove=11108.1ms
+C_auth r1 timed 6 prove=11495ms
+C_auth r1 timed 7 prove=11072.4ms
+C_auth r1 timed 8 prove=10629.3ms
+C_auth r1 timed 9 prove=11395.2ms
+C_auth r1 timed 10 prove=11756.6ms
+[round 1] 12/39 authH32
+authH32 r1 warm 0 prove=11818.1ms
+authH32 r1 timed 1 prove=10133.5ms
+authH32 r1 timed 2 prove=10867.7ms
+authH32 r1 timed 3 prove=9525.1ms
+authH32 r1 timed 4 prove=10924.3ms
+authH32 r1 timed 5 prove=10747.4ms
+[round 1] 13/39 authH12
+authH12 r1 warm 0 prove=10897.1ms
+authH12 r1 timed 1 prove=11176.1ms
+authH12 r1 timed 2 prove=9725.4ms
+authH12 r1 timed 3 prove=9654ms
+authH12 r1 timed 4 prove=10612.3ms
+authH12 r1 timed 5 prove=9616.4ms
+[round 1] 14/39 B
+B r1 warm 0 prove=9986.4ms
+B r1 timed 1 prove=10255.7ms
+B r1 timed 2 prove=10370.5ms
+B r1 timed 3 prove=10489.3ms
+B r1 timed 4 prove=9922.7ms
+B r1 timed 5 prove=7227.8ms
+B r1 timed 6 prove=9556.7ms
+B r1 timed 7 prove=10543.9ms
+B r1 timed 8 prove=9711.5ms
+B r1 timed 9 prove=7375ms
+B r1 timed 10 prove=10192.7ms
+[round 1] 15/39 pos300
+pos300 r1 warm 0 prove=10816.1ms
+pos300 r1 timed 1 prove=11439.7ms
+pos300 r1 timed 2 prove=10453.3ms
+pos300 r1 timed 3 prove=10315.1ms
+pos300 r1 timed 4 prove=10869.4ms
+pos300 r1 timed 5 prove=11464.4ms
+[round 1] 16/39 pos2704
+pos2704 r1 warm 0 prove=16095ms
+pos2704 r1 timed 1 prove=16645.1ms
+pos2704 r1 timed 2 prove=16680.7ms
+pos2704 r1 timed 3 prove=15864ms
+pos2704 r1 timed 4 prove=17217.3ms
+pos2704 r1 timed 5 prove=12918.9ms
+[round 1] 17/39 D_reg
+D_reg r1 warm 0 prove=11918.1ms
+D_reg r1 timed 1 prove=11447.6ms
+D_reg r1 timed 2 prove=10064.5ms
+D_reg r1 timed 3 prove=12653.8ms
+D_reg r1 timed 4 prove=13214.8ms
+D_reg r1 timed 5 prove=9314.5ms
+D_reg r1 timed 6 prove=12415.5ms
+D_reg r1 timed 7 prove=10045.9ms
+D_reg r1 timed 8 prove=9941.8ms
+D_reg r1 timed 9 prove=9299.4ms
+D_reg r1 timed 10 prove=9605.9ms
+[round 1] 18/39 D
+D r1 warm 0 prove=12904.7ms
+D r1 timed 1 prove=11167.3ms
+D r1 timed 2 prove=11119.4ms
+D r1 timed 3 prove=10502.1ms
+D r1 timed 4 prove=10786.3ms
+D r1 timed 5 prove=10071ms
+D r1 timed 6 prove=9955.8ms
+D r1 timed 7 prove=10416.1ms
+D r1 timed 8 prove=10524.8ms
+D r1 timed 9 prove=10030.6ms
+D r1 timed 10 prove=11271ms
+[round 1] 19/39 A
+A r1 warm 0 prove=10026.1ms
+A r1 timed 1 prove=10333.3ms
+A r1 timed 2 prove=10312.2ms
+A r1 timed 3 prove=8801.8ms
+A r1 timed 4 prove=10790.8ms
+A r1 timed 5 prove=9739ms
+A r1 timed 6 prove=10590.9ms
+A r1 timed 7 prove=9378.4ms
+A r1 timed 8 prove=6297.3ms
+A r1 timed 9 prove=10553.5ms
+A r1 timed 10 prove=8851.6ms
+[round 1] 20/39 authH24
+authH24 r1 warm 0 prove=9791.5ms
+authH24 r1 timed 1 prove=10012ms
+authH24 r1 timed 2 prove=9294.4ms
+authH24 r1 timed 3 prove=9862.7ms
+authH24 r1 timed 4 prove=9675.2ms
+authH24 r1 timed 5 prove=8010.7ms
+[round 1] 21/39 pos16
+pos16 r1 warm 0 prove=10559.9ms
+pos16 r1 timed 1 prove=9695.4ms
+pos16 r1 timed 2 prove=10153.6ms
+pos16 r1 timed 3 prove=9281.3ms
+pos16 r1 timed 4 prove=7685.9ms
+pos16 r1 timed 5 prove=9528.9ms
+[round 1] 22/39 D_thr
+D_thr r1 warm 0 prove=10226.6ms
+D_thr r1 timed 1 prove=11966.8ms
+D_thr r1 timed 2 prove=10341.3ms
+D_thr r1 timed 3 prove=11786.1ms
+D_thr r1 timed 4 prove=10589.5ms
+D_thr r1 timed 5 prove=11570.7ms
+D_thr r1 timed 6 prove=9139ms
+D_thr r1 timed 7 prove=10067.7ms
+D_thr r1 timed 8 prove=10923.2ms
+D_thr r1 timed 9 prove=11630ms
+D_thr r1 timed 10 prove=10699.3ms
+[round 1] 23/39 pos656
+SCHNORR BACKTRACE:
+pos656 r1 warm 0 prove=11214.3ms
+pos656 r1 timed 1 prove=11320.7ms
+pos656 r1 timed 2 prove=12034.2ms
+pos656 r1 timed 3 prove=12187ms
+pos656 r1 timed 4 prove=9902.7ms
+pos656 r1 timed 5 prove=12154.6ms
+[round 1] 24/39 pos140
+pos140 r1 warm 0 prove=10251ms
+pos140 r1 timed 1 prove=10554.5ms
+pos140 r1 timed 2 prove=7302ms
+pos140 r1 timed 3 prove=9345ms
+pos140 r1 timed 4 prove=10218.6ms
+pos140 r1 timed 5 prove=10614.3ms
+[round 1] 25/39 pos1300
+pos1300 r1 warm 0 prove=12164.6ms
+pos1300 r1 timed 1 prove=11425.7ms
+pos1300 r1 timed 2 prove=10690.9ms
+pos1300 r1 timed 3 prove=12019.4ms
+pos1300 r1 timed 4 prove=13014.6ms
+pos1300 r1 timed 5 prove=11559.6ms
+[round 1] 26/39 pos144
+pos144 r1 warm 0 prove=11236.5ms
+pos144 r1 timed 1 prove=8990.5ms
+pos144 r1 timed 2 prove=9934ms
+pos144 r1 timed 3 prove=9576.5ms
+pos144 r1 timed 4 prove=10549.2ms
+pos144 r1 timed 5 prove=9864.4ms
+[round 1] 27/39 C_null
+C_null r1 warm 0 prove=12067.1ms
+C_null r1 timed 1 prove=11057.2ms
+C_null r1 timed 2 prove=11882ms
+C_null r1 timed 3 prove=12842.1ms
+C_null r1 timed 4 prove=11278.8ms
+C_null r1 timed 5 prove=11696.6ms
+C_null r1 timed 6 prove=12334.7ms
+C_null r1 timed 7 prove=12772.5ms
+C_null r1 timed 8 prove=12079.9ms
+C_null r1 timed 9 prove=10145.6ms
+C_null r1 timed 10 prove=10862.8ms
+[round 1] 28/39 pos1
+pos1 r1 warm 0 prove=11467.6ms
+pos1 r1 timed 1 prove=10712.7ms
+pos1 r1 timed 2 prove=9708.1ms
+pos1 r1 timed 3 prove=10733.4ms
+pos1 r1 timed 4 prove=10185.4ms
+pos1 r1 timed 5 prove=8710.3ms
+[round 1] 29/39 authH8
+authH8 r1 warm 0 prove=10519.8ms
+authH8 r1 timed 1 prove=10792.9ms
+authH8 r1 timed 2 prove=10230.8ms
+authH8 r1 timed 3 prove=9327.2ms
+authH8 r1 timed 4 prove=10292.5ms
+authH8 r1 timed 5 prove=11909.5ms
+[round 1] 30/39 regH40
+regH40 r1 warm 0 prove=12618.8ms
+regH40 r1 timed 1 prove=12284.1ms
+regH40 r1 timed 2 prove=11464.1ms
+regH40 r1 timed 3 prove=11827.9ms
+regH40 r1 timed 4 prove=11895.1ms
+regH40 r1 timed 5 prove=10374.5ms
+[round 1] 31/39 authH4
+~/zkpt-work/node_modules/o1js/dist/node/bindings/compiled/_node_bindings/o1js_node.bc.cjs:6761
+         throw err;
+         ^
+
+Error: index 8 is out of range for 8 leaves.
+    at MerkleTree.setLeaf (file://~/zkpt-work/node_modules/o1js/dist/node/lib/provable/merkle-tree.js:83:19)
+    at file://~/zkpt-work/experiments/v2/config-runner.js:55:10
+    at Array.forEach (<anonymous>)
+    at file://~/zkpt-work/experiments/v2/config-runner.js:49:6
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+Node.js v22.23.1
+!! authH4 exited with 7
+[round 1] 32/39 pos640
+pos640 r1 warm 0 prove=11066ms
+pos640 r1 timed 1 prove=10510.4ms
+pos640 r1 timed 2 prove=12537.5ms
+pos640 r1 timed 3 prove=10422.9ms
+pos640 r1 timed 4 prove=11015.6ms
+pos640 r1 timed 5 prove=12956.4ms
+[round 1] 33/39 pos5390
+pos5390 r1 warm 0 prove=18437.6ms
+pos5390 r1 timed 1 prove=16948.3ms
+pos5390 r1 timed 2 prove=17630.1ms
+pos5390 r1 timed 3 prove=18246.4ms
+pos5390 r1 timed 4 prove=15638.5ms
+pos5390 r1 timed 5 prove=17223.6ms
+[round 1] 34/39 regH24
+regH24 r1 warm 0 prove=10906.5ms
+regH24 r1 timed 1 prove=11147.4ms
+regH24 r1 timed 2 prove=11929.4ms
+regH24 r1 timed 3 prove=10147ms
+regH24 r1 timed 4 prove=10073.9ms
+regH24 r1 timed 5 prove=10990.2ms
+[round 1] 35/39 pos15
+pos15 r1 warm 0 prove=10086.3ms
+pos15 r1 timed 1 prove=10193.7ms
+pos15 r1 timed 2 prove=9658.9ms
+pos15 r1 timed 3 prove=10516.9ms
+pos15 r1 timed 4 prove=10193.3ms
+pos15 r1 timed 5 prove=9799.4ms
+[round 1] 36/39 pos55
+pos55 r1 warm 0 prove=10876.3ms
+pos55 r1 timed 1 prove=9723.9ms
+pos55 r1 timed 2 prove=10747.7ms
+pos55 r1 timed 3 prove=10253.2ms
+pos55 r1 timed 4 prove=10599.1ms
+pos55 r1 timed 5 prove=11007.3ms
+[round 1] 37/39 D_auth
+D_auth r1 warm 0 prove=13424ms
+D_auth r1 timed 1 prove=11885.5ms
+D_auth r1 timed 2 prove=12520.9ms
+D_auth r1 timed 3 prove=11308.2ms
+D_auth r1 timed 4 prove=9797ms
+D_auth r1 timed 5 prove=10504ms
+D_auth r1 timed 6 prove=10831.5ms
+D_auth r1 timed 7 prove=11709.3ms
+D_auth r1 timed 8 prove=9619.5ms
+D_auth r1 timed 9 prove=10855.1ms
+D_auth r1 timed 10 prove=11266ms
+[round 1] 38/39 pos315
+pos315 r1 warm 0 prove=11367.9ms
+pos315 r1 timed 1 prove=8959.4ms
+pos315 r1 timed 2 prove=10226.3ms
+pos315 r1 timed 3 prove=10503.4ms
+pos315 r1 timed 4 prove=11381.7ms
+pos315 r1 timed 5 prove=9953.5ms
+[round 1] 39/39 regH48
+regH48 r1 warm 0 prove=11346.3ms
+regH48 r1 timed 1 prove=11671.9ms
+regH48 r1 timed 2 prove=10419.4ms
+regH48 r1 timed 3 prove=10707.4ms
+regH48 r1 timed 4 prove=10657.8ms
+regH48 r1 timed 5 prove=10280.2ms
+=== 2026-12-13T15:38:14Z A/B/C session 2
+s2 seg1 #0 warm  A D1 prove=7989.2ms
+s2 seg1 #1 warm  B D2 prove=10558.6ms
+s2 seg1 #2 warm  C D1 prove=11406.9ms
+s2 seg1 #3 timed C D2 prove=10742ms
+s2 seg1 #4 timed A D1 prove=10065.9ms
+s2 seg1 #5 timed C D1 prove=11627.4ms
+s2 seg1 #6 timed A D2 prove=9747.3ms
+s2 seg1 #7 timed C D2 prove=11672.9ms
+s2 seg1 #8 timed C D2 prove=9526.2ms
+s2 seg1 #9 timed B D1 prove=8676.7ms
+s2 seg1 #10 timed C D2 prove=9843.3ms
+s2 seg1 #11 timed B D1 prove=9398.7ms
+s2 seg1 #12 timed A D2 prove=10757.7ms
+s2 seg1 #13 timed A D1 prove=10842.6ms
+s2 seg1 #14 timed C D1 prove=10820.5ms
+s2 seg1 #15 timed B D2 prove=9852.3ms
+s2 seg1 #16 timed A D1 prove=10174.5ms
+s2 seg1 #17 timed C D1 prove=11324.6ms
+s2 seg1 #18 timed B D1 prove=10295.1ms
+s2 seg1 #19 timed C D1 prove=11902.2ms
+s2 seg1 #20 timed B D2 prove=10769.7ms
+s2 seg1 #21 timed B D2 prove=9258.2ms
+s2 seg1 #22 timed B D2 prove=10113.7ms
+s2 seg1 #23 timed A D1 prove=10367.5ms
+s2 seg1 #24 timed A D1 prove=11502.2ms
+s2 seg1 #25 timed A D1 prove=9984.2ms
+s2 seg1 #26 timed A D1 prove=11242.7ms
+s2 seg1 #27 timed A D1 prove=9807.5ms
+s2 seg1 #28 timed A D2 prove=11669.1ms
+s2 seg1 #29 timed C D2 prove=10956.2ms
+s2 seg1 #30 timed C D2 prove=13033.6ms
+s2 seg1 #31 timed C D1 prove=12145.2ms
+s2 seg1 #32 timed A D1 prove=9586.8ms
+s2 seg1 #33 timed B D1 prove=10939.3ms
+s2 seg1 #34 timed A D1 prove=12296.5ms
+s2 seg1 #35 timed B D1 prove=11563.6ms
+s2 seg1 #36 timed A D2 prove=11749.9ms
+s2 seg1 #37 timed B D2 prove=12011.3ms
+s2 seg1 #38 timed C D2 prove=14059.6ms
+s2 seg1 #39 timed C D2 prove=14207.1ms
+s2 seg1 #40 timed A D1 prove=11947ms
+s2 seg1 #41 timed A D2 prove=12132.4ms
+s2 seg1 #42 timed A D2 prove=11209.6ms
+s2 seg1 #43 timed A D2 prove=11220.3ms
+s2 seg1 #44 timed B D2 prove=10652.2ms
+s2 seg1 #45 timed C D1 prove=14418ms
+s2 seg1 #46 timed C D2 prove=13353.5ms
+s2 seg1 #47 timed A D2 prove=11693.8ms
+s2 seg1 #48 timed C D2 prove=13710.2ms
+s2 seg1 #49 timed B D1 prove=12041.8ms
+s2 seg1 #50 timed A D2 prove=11773.8ms
+s2 seg1 #51 timed C D1 prove=14591.7ms
+s2 seg1 #52 timed A D1 prove=10793.8ms
+s2 seg1 #53 timed A D1 prove=11747.9ms
+s2 seg1 #54 timed A D1 prove=11557.1ms
+s2 seg1 #55 timed C D2 prove=12766.6ms
+s2 seg1 #56 timed C D1 prove=13053.3ms
+s2 seg1 #57 timed C D2 prove=14154.4ms
+s2 seg1 #58 timed B D1 prove=11969.8ms
+s2 seg1 #59 timed B D2 prove=11197.5ms
+s2 seg1 #60 timed C D2 prove=13903.8ms
+s2 seg1 #61 timed B D2 prove=11717.7ms
+s2 seg1 #62 timed B D2 prove=11999ms
+s2 seg1 #63 timed C D2 prove=13736.9ms
+s2 seg1 #64 timed A D2 prove=11307.6ms
+s2 seg1 #65 timed C D1 prove=13768ms
+s2 seg1 #66 timed A D2 prove=11420.4ms
+s2 seg1 #67 timed C D1 prove=13732.1ms
+s2 seg1 #68 timed B D1 prove=11131.2ms
+s2 seg1 #69 timed B D2 prove=11542.2ms
+s2 seg1 #70 timed C D1 prove=13511.4ms
+s2 seg1 #71 timed B D1 prove=10707.5ms
+s2 seg1 #72 timed C D1 prove=12802ms
+s2 seg1 #73 timed C D1 prove=13727.2ms
+s2 seg1 #74 timed B D2 prove=11821.4ms
+s2 seg1 #75 timed A D2 prove=11367.6ms
+s2 seg1 #76 timed A D1 prove=10714.3ms
+s2 seg1 #77 timed B D1 prove=11506.5ms
+s2 seg1 #78 timed A D2 prove=11404.7ms
+s2 seg1 #79 timed C D1 prove=12888.6ms
+s2 seg1 #80 timed B D1 prove=12146.1ms
+s2 seg1 #81 timed C D2 prove=12667.6ms
+s2 seg1 #82 timed B D1 prove=10863.2ms
+s2 seg1 #83 timed A D2 prove=11292.4ms
+s2 seg1 #84 timed B D1 prove=10272.9ms
+s2 seg1 #85 timed A D1 prove=11187.7ms
+s2 seg1 #86 timed B D1 prove=11180.1ms
+s2 seg1 #87 timed B D2 prove=11102.7ms
+s2 seg1 #88 timed C D1 prove=11975.3ms
+s2 seg1 #89 timed B D2 prove=11297.4ms
+s2 seg1 #90 timed A D2 prove=10441.2ms
+s2 seg1 #91 timed C D2 prove=12849.6ms
+s2 seg1 #92 timed C D2 prove=12725.4ms
+s2 seg1 #93 timed A D1 prove=11016.5ms
+s2 seg1 #94 timed C D2 prove=13243.2ms
+s2 seg1 #95 timed C D2 prove=12675.3ms
+s2 seg1 #96 timed B D2 prove=10523ms
+s2 seg1 #97 timed B D2 prove=10363.1ms
+s2 seg1 #98 timed B D2 prove=11060.2ms
+s2 seg1 #99 timed A D1 prove=11107.7ms
+s2 seg1 #100 timed B D1 prove=10535.7ms
+s2 seg1 #101 timed A D2 prove=10334.2ms
+s2 seg1 #102 timed C D1 prove=12952.1ms
+s2 seg1 #103 timed B D2 prove=10812.7ms
+s2 seg1 #104 timed B D1 prove=11295.3ms
+s2 seg1 #105 timed B D2 prove=10682.1ms
+s2 seg1 #106 timed B D1 prove=11100.3ms
+s2 seg1 #107 timed A D2 prove=10481.7ms
+s2 seg1 #108 timed B D2 prove=11343.7ms
+s2 seg1 #109 timed B D1 prove=10577.2ms
+s2 seg1 #110 timed B D2 prove=9937.6ms
+s2 seg1 #111 timed A D1 prove=12626.6ms
+s2 seg1 #112 timed C D2 prove=12741.3ms
+s2 seg1 #113 timed A D1 prove=11169.4ms
+s2 seg1 #114 timed C D1 prove=10691.7ms
+[watchdog] {"at":"2026-12-13T16:06:54.954Z","cmd":"node experiments/v2/abc-interleaved.js 102 2 results/v2/abc 20","event":"stall","attempt":1,"silentSec":305}
+[watchdog] {"at":"2026-12-13T16:06:55.118Z","cmd":"node experiments/v2/abc-interleaved.js 102 2 results/v2/abc 20","event":"restart","nextAttempt":2}
+s2 resuming segment 2 at order 115/123
+s2 seg2 #-1 warm  A D1 prove=10476.6ms
+s2 seg2 #-2 warm  B D2 prove=10579.6ms
+s2 seg2 #-3 warm  C D1 prove=11659.6ms
+s2 seg2 #115 timed C D1 prove=10759.7ms
+s2 seg2 #116 timed C D1 prove=10839.5ms
+s2 seg2 #117 timed A D2 prove=9698.3ms
+s2 seg2 #118 timed B D1 prove=9183ms
+s2 seg2 #119 timed A D2 prove=10094.1ms
+s2 seg2 #120 timed A D2 prove=10200.5ms
+s2 seg2 #121 timed C D1 prove=11166.2ms
+s2 seg2 #122 timed B D1 prove=10986ms
+[watchdog] {"at":"2026-12-13T16:09:28.023Z","cmd":"node experiments/v2/abc-interleaved.js 102 2 results/v2/abc 20","event":"completed-after-restart","attempt":2,"code":0}
+=== 2026-12-13T16:09:28Z ladder+sweeps round 2
+[round 2] 1/39 D_thr
+D_thr r2 warm 0 prove=11676.1ms
+D_thr r2 timed 1 prove=11421.4ms
+D_thr r2 timed 2 prove=10586.1ms
+D_thr r2 timed 3 prove=11564.2ms
+D_thr r2 timed 4 prove=11983.6ms
+D_thr r2 timed 5 prove=10105.4ms
+D_thr r2 timed 6 prove=11650.7ms
+D_thr r2 timed 7 prove=11524.3ms
+D_thr r2 timed 8 prove=11736.4ms
+D_thr r2 timed 9 prove=10271.2ms
+D_thr r2 timed 10 prove=11907.8ms
+[round 2] 2/39 pos5390
+pos5390 r2 warm 0 prove=18055.3ms
+pos5390 r2 timed 1 prove=18556.2ms
+pos5390 r2 timed 2 prove=17790.2ms
+pos5390 r2 timed 3 prove=17937.6ms
+pos5390 r2 timed 4 prove=17493.7ms
+pos5390 r2 timed 5 prove=16274.2ms
+[round 2] 3/39 pos140
+pos140 r2 warm 0 prove=10268.5ms
+pos140 r2 timed 1 prove=11232.4ms
+pos140 r2 timed 2 prove=9875.5ms
+pos140 r2 timed 3 prove=10181.3ms
+pos140 r2 timed 4 prove=11997.8ms
+pos140 r2 timed 5 prove=9706.5ms
+[round 2] 4/39 C_null
+C_null r2 warm 0 prove=12423.7ms
+C_null r2 timed 1 prove=11839.6ms
+C_null r2 timed 2 prove=11059.2ms
+C_null r2 timed 3 prove=11075.5ms
+C_null r2 timed 4 prove=10718ms
+C_null r2 timed 5 prove=12299.1ms
+C_null r2 timed 6 prove=10621.4ms
+C_null r2 timed 7 prove=11249ms
+C_null r2 timed 8 prove=11349.5ms
+C_null r2 timed 9 prove=8748.4ms
+C_null r2 timed 10 prove=11046ms
+[round 2] 5/39 pos59
+pos59 r2 warm 0 prove=10037.1ms
+pos59 r2 timed 1 prove=10925.2ms
+pos59 r2 timed 2 prove=9733.9ms
+pos59 r2 timed 3 prove=11114.3ms
+pos59 r2 timed 4 prove=9757.7ms
+pos59 r2 timed 5 prove=9064.3ms
+[round 2] 6/39 D_B
+D_B r2 warm 0 prove=10363.8ms
+D_B r2 timed 1 prove=9547.3ms
+D_B r2 timed 2 prove=10123.6ms
+D_B r2 timed 3 prove=8711ms
+D_B r2 timed 4 prove=9675.9ms
+D_B r2 timed 5 prove=9794.3ms
+D_B r2 timed 6 prove=10216.8ms
+D_B r2 timed 7 prove=10057.8ms
+D_B r2 timed 8 prove=9906.2ms
+D_B r2 timed 9 prove=9188.2ms
+D_B r2 timed 10 prove=10050.2ms
+[round 2] 7/39 authH20
+authH20 r2 warm 0 prove=10426.5ms
+authH20 r2 timed 1 prove=10055.9ms
+authH20 r2 timed 2 prove=10959.1ms
+authH20 r2 timed 3 prove=10068.5ms
+authH20 r2 timed 4 prove=9817.6ms
+authH20 r2 timed 5 prove=10633.7ms
+[round 2] 8/39 authH4
+~/zkpt-work/node_modules/o1js/dist/node/bindings/compiled/_node_bindings/o1js_node.bc.cjs:6761
+         throw err;
+         ^
+
+Error: index 8 is out of range for 8 leaves.
+    at MerkleTree.setLeaf (file://~/zkpt-work/node_modules/o1js/dist/node/lib/provable/merkle-tree.js:83:19)
+    at file://~/zkpt-work/experiments/v2/config-runner.js:55:10
+    at Array.forEach (<anonymous>)
+    at file://~/zkpt-work/experiments/v2/config-runner.js:49:6
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+Node.js v22.23.1
+!! authH4 exited with 7
+[round 2] 9/39 D_reg
+D_reg r2 warm 0 prove=10628.1ms
+D_reg r2 timed 1 prove=10611.1ms
+D_reg r2 timed 2 prove=11011.7ms
+D_reg r2 timed 3 prove=11606.4ms
+D_reg r2 timed 4 prove=11824.9ms
+D_reg r2 timed 5 prove=10534.3ms
+D_reg r2 timed 6 prove=11512.7ms
+D_reg r2 timed 7 prove=11137.4ms
+D_reg r2 timed 8 prove=11516ms
+D_reg r2 timed 9 prove=10603.9ms
+D_reg r2 timed 10 prove=11560.2ms
+[round 2] 10/39 pos315
+pos315 r2 warm 0 prove=12291.6ms
+pos315 r2 timed 1 prove=10544.7ms
+pos315 r2 timed 2 prove=6821.5ms
+pos315 r2 timed 3 prove=11605.8ms
+pos315 r2 timed 4 prove=11307.8ms
+pos315 r2 timed 5 prove=9254.5ms
+[round 2] 11/39 pos55
+pos55 r2 warm 0 prove=10001.8ms
+pos55 r2 timed 1 prove=10235.4ms
+pos55 r2 timed 2 prove=7919.5ms
+pos55 r2 timed 3 prove=9817.3ms
+pos55 r2 timed 4 prove=10578.1ms
+pos55 r2 timed 5 prove=9203ms
+[round 2] 12/39 pos144
+pos144 r2 warm 0 prove=10651.2ms
+pos144 r2 timed 1 prove=11084.7ms
+pos144 r2 timed 2 prove=10479ms
+pos144 r2 timed 3 prove=10569.5ms
+pos144 r2 timed 4 prove=10524.9ms
+pos144 r2 timed 5 prove=9530.8ms
+[round 2] 13/39 regH40
+regH40 r2 warm 0 prove=12878.6ms
+regH40 r2 timed 1 prove=11263.5ms
+regH40 r2 timed 2 prove=11899.4ms
+regH40 r2 timed 3 prove=10116.4ms
+regH40 r2 timed 4 prove=9547ms
+regH40 r2 timed 5 prove=10354.3ms
+[round 2] 14/39 pos2660
+pos2660 r2 warm 0 prove=14174.7ms
+pos2660 r2 timed 1 prove=12662.6ms
+pos2660 r2 timed 2 prove=14264.6ms
+pos2660 r2 timed 3 prove=13975.3ms
+pos2660 r2 timed 4 prove=13167.8ms
+pos2660 r2 timed 5 prove=12918.5ms
+[round 2] 15/39 authH16
+authH16 r2 warm 0 prove=10977ms
+authH16 r2 timed 1 prove=10882.6ms
+authH16 r2 timed 2 prove=10962.2ms
+authH16 r2 timed 3 prove=9342ms
+authH16 r2 timed 4 prove=10163.3ms
+authH16 r2 timed 5 prove=4046.7ms
+[round 2] 16/39 pos656
+pos656 r2 warm 0 prove=12496.9ms
+pos656 r2 timed 1 prove=11923.7ms
+pos656 r2 timed 2 prove=11604.5ms
+pos656 r2 timed 3 prove=11462.1ms
+pos656 r2 timed 4 prove=11946.2ms
+pos656 r2 timed 5 prove=11228.5ms
+[round 2] 17/39 regH32
+regH32 r2 warm 0 prove=12409.1ms
+regH32 r2 timed 1 prove=12583.1ms
+regH32 r2 timed 2 prove=11354.3ms
+regH32 r2 timed 3 prove=9613.9ms
+regH32 r2 timed 4 prove=10158.5ms
+regH32 r2 timed 5 prove=10180.2ms
+[round 2] 18/39 regH16
+regH16 r2 warm 0 prove=11731.2ms
+regH16 r2 timed 1 prove=11571ms
+regH16 r2 timed 2 prove=10205.6ms
+regH16 r2 timed 3 prove=11339.2ms
+regH16 r2 timed 4 prove=9864.5ms
+regH16 r2 timed 5 prove=10497.5ms
+[round 2] 19/39 pos16
+pos16 r2 warm 0 prove=9959.8ms
+pos16 r2 timed 1 prove=9777.7ms
+pos16 r2 timed 2 prove=9167.4ms
+pos16 r2 timed 3 prove=9737ms
+pos16 r2 timed 4 prove=10590.9ms
+pos16 r2 timed 5 prove=9817.3ms
+[round 2] 20/39 T
+T r2 warm 0 prove=9540.6ms
+T r2 timed 1 prove=9629.8ms
+T r2 timed 2 prove=9668.8ms
+T r2 timed 3 prove=10947.4ms
+T r2 timed 4 prove=10223.8ms
+T r2 timed 5 prove=9847.5ms
+T r2 timed 6 prove=10667.1ms
+T r2 timed 7 prove=9905.2ms
+T r2 timed 8 prove=10588.7ms
+T r2 timed 9 prove=9857.2ms
+T r2 timed 10 prove=9260.6ms
+[round 2] 21/39 authH32
+authH32 r2 warm 0 prove=10628.8ms
+authH32 r2 timed 1 prove=8660.6ms
+authH32 r2 timed 2 prove=10379.6ms
+authH32 r2 timed 3 prove=10624.8ms
+authH32 r2 timed 4 prove=10747ms
+authH32 r2 timed 5 prove=10307.1ms
+[round 2] 22/39 pos300
+pos300 r2 warm 0 prove=9770.2ms
+pos300 r2 timed 1 prove=10982.7ms
+pos300 r2 timed 2 prove=11330.5ms
+pos300 r2 timed 3 prove=8728.2ms
+pos300 r2 timed 4 prove=10605.8ms
+pos300 r2 timed 5 prove=10969.2ms
+[round 2] 23/39 regH24
+regH24 r2 warm 0 prove=12785.9ms
+regH24 r2 timed 1 prove=10736.3ms
+regH24 r2 timed 2 prove=10506.3ms
+regH24 r2 timed 3 prove=10980.8ms
+regH24 r2 timed 4 prove=11100.5ms
+regH24 r2 timed 5 prove=9812.1ms
+[round 2] 24/39 pos640
+pos640 r2 warm 0 prove=11738ms
+pos640 r2 timed 1 prove=11060.9ms
+pos640 r2 timed 2 prove=11104.5ms
+pos640 r2 timed 3 prove=11669.9ms
+pos640 r2 timed 4 prove=11956.9ms
+pos640 r2 timed 5 prove=8944.2ms
+[round 2] 25/39 authH12
+authH12 r2 warm 0 prove=9068.6ms
+authH12 r2 timed 1 prove=10464ms
+authH12 r2 timed 2 prove=10791.8ms
+authH12 r2 timed 3 prove=9442.7ms
+authH12 r2 timed 4 prove=10020.8ms
+authH12 r2 timed 5 prove=11013.1ms
+[round 2] 26/39 pos1
+pos1 r2 warm 0 prove=7799.6ms
+pos1 r2 timed 1 prove=6763.9ms
+pos1 r2 timed 2 prove=7673.5ms
+pos1 r2 timed 3 prove=9113.2ms
+pos1 r2 timed 4 prove=10299.8ms
+pos1 r2 timed 5 prove=9689.6ms
+[round 2] 27/39 C_auth
+C_auth r2 warm 0 prove=11105.2ms
+C_auth r2 timed 1 prove=10960.1ms
+C_auth r2 timed 2 prove=10818.4ms
+C_auth r2 timed 3 prove=10869.6ms
+C_auth r2 timed 4 prove=11083.1ms
+C_auth r2 timed 5 prove=9514.4ms
+C_auth r2 timed 6 prove=10245.9ms
+C_auth r2 timed 7 prove=9352.4ms
+C_auth r2 timed 8 prove=10089.2ms
+C_auth r2 timed 9 prove=10613.5ms
+C_auth r2 timed 10 prove=8359.2ms
+[round 2] 28/39 pos2704
+pos2704 r2 warm 0 prove=17542.9ms
+pos2704 r2 timed 1 prove=15771.2ms
+pos2704 r2 timed 2 prove=13969.1ms
+pos2704 r2 timed 3 prove=16178.9ms
+pos2704 r2 timed 4 prove=16510.2ms
+pos2704 r2 timed 5 prove=12628.2ms
+[round 2] 29/39 pos1339
+pos1339 r2 warm 0 prove=13893.7ms
+pos1339 r2 timed 1 prove=11539.5ms
+pos1339 r2 timed 2 prove=13017.9ms
+pos1339 r2 timed 3 prove=13327.6ms
+pos1339 r2 timed 4 prove=12399.2ms
+pos1339 r2 timed 5 prove=12566.5ms
+[round 2] 30/39 regH48
+regH48 r2 warm 0 prove=10864.6ms
+regH48 r2 timed 1 prove=10380.3ms
+regH48 r2 timed 2 prove=10997.9ms
+regH48 r2 timed 3 prove=9430.9ms
+regH48 r2 timed 4 prove=12173ms
+regH48 r2 timed 5 prove=10854.2ms
+[round 2] 31/39 pos1300
+pos1300 r2 warm 0 prove=11357.9ms
+pos1300 r2 timed 1 prove=11284.7ms
+pos1300 r2 timed 2 prove=11636.4ms
+pos1300 r2 timed 3 prove=12406.1ms
+pos1300 r2 timed 4 prove=10341.7ms
+pos1300 r2 timed 5 prove=11744.4ms
+[round 2] 32/39 C
+C r2 warm 0 prove=10609ms
+C r2 timed 1 prove=7342.1ms
+C r2 timed 2 prove=11406.8ms
+C r2 timed 3 prove=10456.3ms
+C r2 timed 4 prove=11203.9ms
+C r2 timed 5 prove=8160.3ms
+C r2 timed 6 prove=9238.3ms
+C r2 timed 7 prove=11455.9ms
+C r2 timed 8 prove=8112.8ms
+C r2 timed 9 prove=11586.5ms
+C r2 timed 10 prove=11590.3ms
+[round 2] 33/39 B
+B r2 warm 0 prove=9513.5ms
+B r2 timed 1 prove=10064.4ms
+B r2 timed 2 prove=8081.7ms
+B r2 timed 3 prove=9038.6ms
+B r2 timed 4 prove=8926.2ms
+B r2 timed 5 prove=8498.4ms
+B r2 timed 6 prove=9898.5ms
+B r2 timed 7 prove=9458.3ms
+B r2 timed 8 prove=8047.1ms
+B r2 timed 9 prove=9805ms
+B r2 timed 10 prove=9987.4ms
+[round 2] 34/39 authH8
+authH8 r2 warm 0 prove=8847.9ms
+authH8 r2 timed 1 prove=6693.2ms
+authH8 r2 timed 2 prove=6424.9ms
+authH8 r2 timed 3 prove=9482.6ms
+authH8 r2 timed 4 prove=9163.3ms
+authH8 r2 timed 5 prove=9799.6ms
+[round 2] 35/39 D
+D r2 warm 0 prove=11993.5ms
+D r2 timed 1 prove=11258.8ms
+D r2 timed 2 prove=11368.4ms
+D r2 timed 3 prove=10164.8ms
+D r2 timed 4 prove=10345.3ms
+D r2 timed 5 prove=11254.3ms
+D r2 timed 6 prove=10224.4ms
+D r2 timed 7 prove=10419.4ms
+D r2 timed 8 prove=10679.2ms
+D r2 timed 9 prove=10967.9ms
+D r2 timed 10 prove=11289.5ms
+[round 2] 36/39 pos15
+pos15 r2 warm 0 prove=9617.8ms
+pos15 r2 timed 1 prove=9454ms
+pos15 r2 timed 2 prove=8713.6ms
+pos15 r2 timed 3 prove=9390.2ms
+pos15 r2 timed 4 prove=6384.5ms
+pos15 r2 timed 5 prove=9959.7ms
+[round 2] 37/39 D_auth
+D_auth r2 warm 0 prove=10573.4ms
+D_auth r2 timed 1 prove=9470ms
+D_auth r2 timed 2 prove=11378.5ms
+D_auth r2 timed 3 prove=11999.3ms
+D_auth r2 timed 4 prove=11123.4ms
+D_auth r2 timed 5 prove=11091.8ms
+D_auth r2 timed 6 prove=11053.9ms
+D_auth r2 timed 7 prove=10672.6ms
+D_auth r2 timed 8 prove=10880ms
+D_auth r2 timed 9 prove=11169.2ms
+D_auth r2 timed 10 prove=10606ms
+[round 2] 38/39 authH24
+authH24 r2 warm 0 prove=9096.8ms
+authH24 r2 timed 1 prove=8889.5ms
+authH24 r2 timed 2 prove=9016.1ms
+authH24 r2 timed 3 prove=10654.6ms
+authH24 r2 timed 4 prove=10446.2ms
+authH24 r2 timed 5 prove=10028.9ms
+[round 2] 39/39 A
+A r2 warm 0 prove=10398.7ms
+A r2 timed 1 prove=8672.6ms
+A r2 timed 2 prove=8884.6ms
+A r2 timed 3 prove=8706.6ms
+A r2 timed 4 prove=9499ms
+A r2 timed 5 prove=8709.9ms
+A r2 timed 6 prove=6349ms
+A r2 timed 7 prove=9593.4ms
+A r2 timed 8 prove=9526.9ms
+A r2 timed 9 prove=5841.9ms
+A r2 timed 10 prove=6827.6ms
+=== 2026-12-13T17:14:20Z A/B/C session 3
+s3 seg1 #0 warm  A D1 prove=8141.4ms
+s3 seg1 #1 warm  B D2 prove=10266.5ms
+s3 seg1 #2 warm  C D1 prove=10101.2ms
+s3 seg1 #3 timed A D2 prove=9304.6ms
+s3 seg1 #4 timed A D1 prove=9554.5ms
+s3 seg1 #5 timed A D1 prove=9288.3ms
+s3 seg1 #6 timed A D1 prove=10249.7ms
+s3 seg1 #7 timed B D1 prove=8378.5ms
+s3 seg1 #8 timed B D2 prove=9827.8ms
+s3 seg1 #9 timed A D1 prove=6153.4ms
+s3 seg1 #10 timed A D2 prove=9576.6ms
+s3 seg1 #11 timed C D1 prove=12251.6ms
+s3 seg1 #12 timed C D1 prove=11456.9ms
+s3 seg1 #13 timed C D1 prove=11732.7ms
+s3 seg1 #14 timed C D1 prove=11717.7ms
+s3 seg1 #15 timed C D2 prove=10479.2ms
+s3 seg1 #16 timed C D2 prove=11710.8ms
+s3 seg1 #17 timed C D2 prove=12097.1ms
+s3 seg1 #18 timed B D1 prove=8267.5ms
+s3 seg1 #19 timed A D2 prove=9712.2ms
+s3 seg1 #20 timed A D1 prove=8247.9ms
+s3 seg1 #21 timed B D1 prove=10926.8ms
+s3 seg1 #22 timed A D2 prove=9606.4ms
+s3 seg1 #23 timed A D2 prove=10039.2ms
+s3 seg1 #24 timed C D1 prove=13044.8ms
+s3 seg1 #25 timed B D1 prove=10111.3ms
+s3 seg1 #26 timed B D2 prove=10151.3ms
+s3 seg1 #27 timed B D2 prove=9614.8ms
+s3 seg1 #28 timed A D2 prove=11199.6ms
+s3 seg1 #29 timed B D2 prove=10407.3ms
+s3 seg1 #30 timed A D2 prove=11034.4ms
+s3 seg1 #31 timed B D1 prove=11234.6ms
+s3 seg1 #32 timed C D2 prove=13166.4ms
+s3 seg1 #33 timed C D1 prove=13492.4ms
+s3 seg1 #34 timed A D1 prove=11029.2ms
+s3 seg1 #35 timed B D1 prove=12208.2ms
+s3 seg1 #36 timed A D1 prove=11005.5ms
+s3 seg1 #37 timed B D1 prove=10813.2ms
+s3 seg1 #38 timed B D2 prove=11181.8ms
+s3 seg1 #39 timed B D1 prove=12040.8ms
+s3 seg1 #40 timed A D1 prove=11353.6ms
+s3 seg1 #41 timed C D2 prove=13144.6ms
+s3 seg1 #42 timed A D2 prove=11048.3ms
+s3 seg1 #43 timed B D1 prove=11469.9ms
+s3 seg1 #44 timed B D2 prove=11218ms
+s3 seg1 #45 timed C D2 prove=11527.6ms
+s3 seg1 #46 timed A D2 prove=11392.8ms
+s3 seg1 #47 timed B D1 prove=11818.1ms
+s3 seg1 #48 timed C D1 prove=13654ms
+s3 seg1 #49 timed A D2 prove=10688.1ms
+s3 seg1 #50 timed C D1 prove=13765.8ms
+s3 seg1 #51 timed A D2 prove=11668ms
+s3 seg1 #52 timed B D2 prove=11460.3ms
+s3 seg1 #53 timed B D2 prove=11415.5ms
+s3 seg1 #54 timed A D1 prove=11465.7ms
+s3 seg1 #55 timed C D1 prove=13099ms
+s3 seg1 #56 timed A D2 prove=11279.3ms
+s3 seg1 #57 timed A D1 prove=11310.1ms
+s3 seg1 #58 timed B D2 prove=11263.2ms
+s3 seg1 #59 timed C D2 prove=13089.1ms
+s3 seg1 #60 timed C D2 prove=13049.8ms
+s3 seg1 #61 timed A D2 prove=11314.8ms
+s3 seg1 #62 timed B D2 prove=11435.3ms
+s3 seg1 #63 timed B D2 prove=11293ms
+s3 seg1 #64 timed A D1 prove=11304.5ms
+s3 seg1 #65 timed C D2 prove=13358.8ms
+s3 seg1 #66 timed A D2 prove=11168.9ms
+s3 seg1 #67 timed C D2 prove=13836.6ms
+s3 seg1 #68 timed B D1 prove=10166.4ms
+s3 seg1 #69 timed B D2 prove=11236.5ms
+s3 seg1 #70 timed B D1 prove=11193ms
+s3 seg1 #71 timed C D1 prove=13148.2ms
+s3 seg1 #72 timed A D2 prove=11313.6ms
+s3 seg1 #73 timed A D2 prove=10455.9ms
+s3 seg1 #74 timed C D2 prove=12297.3ms
+s3 seg1 #75 timed B D2 prove=10903.6ms
+s3 seg1 #76 timed C D1 prove=12852.7ms
+s3 seg1 #77 timed B D1 prove=11180ms
+s3 seg1 #78 timed B D1 prove=10273.9ms
+s3 seg1 #79 timed A D1 prove=11087.8ms
+s3 seg1 #80 timed B D2 prove=10732.8ms
+s3 seg1 #81 timed A D2 prove=10935.7ms
+s3 seg1 #82 timed A D1 prove=10715.1ms
+s3 seg1 #83 timed A D1 prove=10896.3ms
+s3 seg1 #84 timed A D2 prove=10290ms
+s3 seg1 #85 timed B D1 prove=10862.7ms
+s3 seg1 #86 timed C D2 prove=12732.3ms
+s3 seg1 #87 timed B D2 prove=10437.7ms
+s3 seg1 #88 timed B D1 prove=10531ms
+s3 seg1 #89 timed C D1 prove=12780.4ms
+s3 seg1 #90 timed C D2 prove=12263.5ms
+SCHNORR BACKTRACE:
+s3 seg1 #91 timed C D1 prove=12707.4ms
+s3 seg1 #92 timed A D1 prove=10546.5ms
+s3 seg1 #93 timed B D2 prove=10126.4ms
+s3 seg1 #94 timed C D2 prove=12169.3ms
+s3 seg1 #95 timed B D2 prove=10187.6ms
+s3 seg1 #96 timed B D2 prove=10272.9ms
+s3 seg1 #97 timed C D1 prove=12466.2ms
+s3 seg1 #98 timed C D2 prove=12468.5ms
+s3 seg1 #99 timed B D1 prove=9613.6ms
+s3 seg1 #100 timed C D1 prove=11109.9ms
+s3 seg1 #101 timed C D1 prove=10261.1ms
+s3 seg1 #102 timed C D2 prove=9573.9ms
+s3 seg1 #103 timed B D1 prove=9472.9ms
+s3 seg1 #104 timed B D2 prove=8533ms
+s3 seg1 #105 timed C D1 prove=11850.5ms
+s3 seg1 #106 timed C D1 prove=10831.7ms
+s3 seg1 #107 timed C D1 prove=10075.1ms
+s3 seg1 #108 timed A D1 prove=8324.4ms
+s3 seg1 #109 timed C D2 prove=11581.9ms
+s3 seg1 #110 timed A D1 prove=10113.2ms
+s3 seg1 #111 timed A D1 prove=8309.4ms
+s3 seg1 #112 timed C D1 prove=10767.1ms
+s3 seg1 #113 timed C D2 prove=10259.6ms
+s3 seg1 #114 timed A D1 prove=6976.4ms
+s3 seg1 #115 timed A D2 prove=8969.5ms
+s3 seg1 #116 timed B D1 prove=6756.3ms
+[watchdog] {"at":"2026-12-13T17:42:15.907Z","cmd":"node experiments/v2/abc-interleaved.js 103 3 results/v2/abc 20","event":"stall","attempt":1,"silentSec":300}
+[watchdog] {"at":"2026-12-13T17:42:16.125Z","cmd":"node experiments/v2/abc-interleaved.js 103 3 results/v2/abc 20","event":"restart","nextAttempt":2}
+s3 resuming segment 2 at order 117/123
+s3 seg2 #-1 warm  A D1 prove=10196ms
+s3 seg2 #-2 warm  B D2 prove=10099.4ms
+s3 seg2 #-3 warm  C D1 prove=11330.2ms
+s3 seg2 #117 timed C D2 prove=12103.7ms
+s3 seg2 #118 timed B D2 prove=9928.3ms
+s3 seg2 #119 timed B D1 prove=9777.7ms
+s3 seg2 #120 timed A D1 prove=8021.7ms
+s3 seg2 #121 timed C D2 prove=11032.6ms
+s3 seg2 #122 timed A D2 prove=9901.3ms
+[watchdog] {"at":"2026-12-13T17:44:25.224Z","cmd":"node experiments/v2/abc-interleaved.js 103 3 results/v2/abc 20","event":"completed-after-restart","attempt":2,"code":0}
+=== 2026-12-13T17:44:25Z security v2 (proofs on, R=5)
+PASS r0 S01_valid_event -> accepted
+PASS r0 S02_duplicate_event_fresh_nonce -> construct (Key already exists in the tree)
+PASS r0 S03_exact_replay -> send (Transaction failed with errors:)
+PASS r0 S04_unenrolled_reporter -> construct (Field.assertEquals(): 199474250205557053714552807539992533813010800413)
+PASS r0 S05_enrolled_id_wrong_key -> construct (Field.assertEquals(): 221337849967309552140395696682423501692817250819)
+PASS r0 S06_nullifier_key_swap -> construct (Field.assertEquals(): 153127595395894476339344721438492912633722120818)
+PASS r0 S07_signature_for_other_event -> construct (Bool.assertTrue(): false != true)
+PASS r0 S08_stale_expiry_slot -> construct (UInt32.assertLessThan: expected 0 < 0)
+PASS r0 S09_date_slot_mismatch -> construct (UInt64.assertLessThanOrEqual: expected 1860257665693 <= 1860255945312)
+PASS r0 S10_threshold_misstated -> construct (Field.assertEquals(): 238759426705296440598573350777818468674505628844)
+PASS r0 S11_over_threshold_is_flagged -> accepted
+PASS r0 S12_encrypt_to_non_regulator_key -> construct (Field.assertEquals(): 741596139872838963183593517264524668443836502372)
+PASS r0 S13_ciphertext_substitution -> detected
+PASS r0 S14_tampered_proof -> send (Transaction verification failed: Cannot update field 'appState' becaus)
+PASS r0 S15a_root_update_operator_only -> send (Transaction verification failed: Cannot update field 'incrementNonce' )
+PASS r0 S15b_root_update_regulator_only -> send (Transaction verification failed: Cannot update field 'incrementNonce' )
+PASS r0 S15c_root_update_impostor_regulator -> construct (Field.assertEquals(): 741596139872838963183593517264524668443836502372)
+PASS r0 S16_front_running_contention -> send (Transaction failed with errors:)
+PASS r0 S17_uint64_overflow_quantity -> construct (UInt64: Expected number between 0 and 2^64 - 1, got 184467440737095516)
+PASS r1 S01_valid_event -> accepted
+PASS r1 S02_duplicate_event_fresh_nonce -> construct (Key already exists in the tree)
+PASS r1 S03_exact_replay -> send (Transaction failed with errors:)
+PASS r1 S04_unenrolled_reporter -> construct (Field.assertEquals(): 294763997008925422342059616286697439693360476944)
+PASS r1 S05_enrolled_id_wrong_key -> construct (Field.assertEquals(): 220248827221034422551643459527085563918377723209)
+PASS r1 S06_nullifier_key_swap -> construct (Field.assertEquals(): 247873850635574464843771244358601569985078685947)
+PASS r1 S07_signature_for_other_event -> construct (Bool.assertTrue(): false != true)
+PASS r1 S08_stale_expiry_slot -> construct (UInt32.assertLessThan: expected 0 < 0)
+PASS r1 S09_date_slot_mismatch -> construct (UInt64.assertLessThanOrEqual: expected 1860257845693 <= 1860256074503)
+PASS r1 S10_threshold_misstated -> construct (Field.assertEquals(): 613589639319380964009655107125601927711343129746)
+PASS r1 S11_over_threshold_is_flagged -> accepted
+PASS r1 S12_encrypt_to_non_regulator_key -> construct (Field.assertEquals(): 741596139872838963183593517264524668443836502372)
+PASS r1 S13_ciphertext_substitution -> detected
+PASS r1 S14_tampered_proof -> send (Transaction verification failed: Cannot update field 'appState' becaus)
+PASS r1 S15a_root_update_operator_only -> send (Transaction verification failed: Cannot update field 'incrementNonce' )
+PASS r1 S15b_root_update_regulator_only -> send (Transaction verification failed: Cannot update field 'incrementNonce' )
+PASS r1 S15c_root_update_impostor_regulator -> construct (Field.assertEquals(): 741596139872838963183593517264524668443836502372)
+PASS r1 S16_front_running_contention -> send (Transaction failed with errors:)
+PASS r1 S17_uint64_overflow_quantity -> construct (UInt64: Expected number between 0 and 2^64 - 1, got 184467440737095516)
+PASS r2 S01_valid_event -> accepted
+PASS r2 S02_duplicate_event_fresh_nonce -> construct (Key already exists in the tree)
+PASS r2 S03_exact_replay -> send (Transaction failed with errors:)
+PASS r2 S04_unenrolled_reporter -> construct (Field.assertEquals(): 950054434599716768500207130365499364931322063372)
+PASS r2 S05_enrolled_id_wrong_key -> construct (Field.assertEquals(): 286735994990542617525629018126798967014288932881)
+PASS r2 S06_nullifier_key_swap -> construct (Field.assertEquals(): 168490360112492032076818288254862801788954571333)
+PASS r2 S07_signature_for_other_event -> construct (Bool.assertTrue(): false != true)
+PASS r2 S08_stale_expiry_slot -> construct (UInt32.assertLessThan: expected 0 < 0)
+PASS r2 S09_date_slot_mismatch -> construct (UInt64.assertLessThanOrEqual: expected 1860257845693 <= 1860256211817)
+PASS r2 S10_threshold_misstated -> construct (Field.assertEquals(): 242031424571088573144178614609382951584352945486)
+PASS r2 S11_over_threshold_is_flagged -> accepted
+PASS r2 S12_encrypt_to_non_regulator_key -> construct (Field.assertEquals(): 741596139872838963183593517264524668443836502372)
+PASS r2 S13_ciphertext_substitution -> detected
+PASS r2 S14_tampered_proof -> send (Transaction verification failed: Cannot update field 'appState' becaus)
+PASS r2 S15a_root_update_operator_only -> send (Transaction verification failed: Cannot update field 'incrementNonce' )
+PASS r2 S15b_root_update_regulator_only -> send (Transaction verification failed: Cannot update field 'incrementNonce' )
+PASS r2 S15c_root_update_impostor_regulator -> construct (Field.assertEquals(): 741596139872838963183593517264524668443836502372)
+PASS r2 S16_front_running_contention -> send (Transaction failed with errors:)
+PASS r2 S17_uint64_overflow_quantity -> construct (UInt64: Expected number between 0 and 2^64 - 1, got 184467440737095516)
+PASS r3 S01_valid_event -> accepted
+PASS r3 S02_duplicate_event_fresh_nonce -> construct (Key already exists in the tree)
+PASS r3 S03_exact_replay -> send (Transaction failed with errors:)
+PASS r3 S04_unenrolled_reporter -> construct (Field.assertEquals(): 967845179230816746583623827811320632131563035530)
+PASS r3 S05_enrolled_id_wrong_key -> construct (Field.assertEquals(): 268645509040703396875009682236496054038615057465)
+PASS r3 S06_nullifier_key_swap -> construct (Field.assertEquals(): 246855827721748095818759826767975735405808078551)
+PASS r3 S07_signature_for_other_event -> construct (Bool.assertTrue(): false != true)
+PASS r3 S08_stale_expiry_slot -> construct (UInt32.assertLessThan: expected 0 < 0)
+PASS r3 S09_date_slot_mismatch -> construct (UInt64.assertLessThanOrEqual: expected 1860258025693 <= 1860256358458)
+PASS r3 S10_threshold_misstated -> construct (Field.assertEquals(): 852470785728633097149650357478123249367502042188)
+PASS r3 S11_over_threshold_is_flagged -> accepted
+PASS r3 S12_encrypt_to_non_regulator_key -> construct (Field.assertEquals(): 741596139872838963183593517264524668443836502372)
+PASS r3 S13_ciphertext_substitution -> detected
+PASS r3 S14_tampered_proof -> send (Transaction verification failed: Cannot update field 'appState' becaus)
+PASS r3 S15a_root_update_operator_only -> send (Transaction verification failed: Cannot update field 'incrementNonce' )
+PASS r3 S15b_root_update_regulator_only -> send (Transaction verification failed: Cannot update field 'incrementNonce' )
+PASS r3 S15c_root_update_impostor_regulator -> construct (Field.assertEquals(): 741596139872838963183593517264524668443836502372)
+PASS r3 S16_front_running_contention -> send (Transaction failed with errors:)
+PASS r3 S17_uint64_overflow_quantity -> construct (UInt64: Expected number between 0 and 2^64 - 1, got 184467440737095516)
+PASS r4 S01_valid_event -> accepted
+PASS r4 S02_duplicate_event_fresh_nonce -> construct (Key already exists in the tree)
+PASS r4 S03_exact_replay -> send (Transaction failed with errors:)
+PASS r4 S04_unenrolled_reporter -> construct (Field.assertEquals(): 170657320524048518720739523136527537001601606817)
+PASS r4 S05_enrolled_id_wrong_key -> construct (Field.assertEquals(): 188097838026005882455969375373427147023361162672)
+PASS r4 S06_nullifier_key_swap -> construct (Field.assertEquals(): 134080251520638435675698320418081106156710329411)
+PASS r4 S07_signature_for_other_event -> construct (Bool.assertTrue(): false != true)
+PASS r4 S08_stale_expiry_slot -> construct (UInt32.assertLessThan: expected 0 < 0)
+PASS r4 S09_date_slot_mismatch -> construct (UInt64.assertLessThanOrEqual: expected 1860258205693 <= 1860256512613)
+PASS r4 S10_threshold_misstated -> construct (Field.assertEquals(): 818047566174716851735028380428258238771652518295)
+PASS r4 S11_over_threshold_is_flagged -> accepted
+PASS r4 S12_encrypt_to_non_regulator_key -> construct (Field.assertEquals(): 741596139872838963183593517264524668443836502372)
+PASS r4 S13_ciphertext_substitution -> detected
+PASS r4 S14_tampered_proof -> send (Transaction verification failed: Cannot update field 'appState' becaus)
+PASS r4 S15a_root_update_operator_only -> send (Transaction verification failed: Cannot update field 'incrementNonce' )
+PASS r4 S15b_root_update_regulator_only -> send (Transaction verification failed: Cannot update field 'incrementNonce' )
+PASS r4 S15c_root_update_impostor_regulator -> construct (Field.assertEquals(): 741596139872838963183593517264524668443836502372)
+PASS r4 S16_front_running_contention -> send (Transaction failed with errors:)
+PASS r4 S17_uint64_overflow_quantity -> construct (UInt64: Expected number between 0 and 2^64 - 1, got 184467440737095516)
+{
+ "S01_valid_event": {
+  "expected": "accepted",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "accepted": 5
+  }
+ },
+ "S02_duplicate_event_fresh_nonce": {
+  "expected": "construct",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "construct": 5
+  }
+ },
+ "S03_exact_replay": {
+  "expected": "send",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "send": 5
+  }
+ },
+ "S04_unenrolled_reporter": {
+  "expected": "construct",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "construct": 5
+  }
+ },
+ "S05_enrolled_id_wrong_key": {
+  "expected": "construct",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "construct": 5
+  }
+ },
+ "S06_nullifier_key_swap": {
+  "expected": "construct",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "construct": 5
+  }
+ },
+ "S07_signature_for_other_event": {
+  "expected": "construct",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "construct": 5
+  }
+ },
+ "S08_stale_expiry_slot": {
+  "expected": "construct",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "construct": 5
+  }
+ },
+ "S09_date_slot_mismatch": {
+  "expected": "construct",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "construct": 5
+  }
+ },
+ "S10_threshold_misstated": {
+  "expected": "construct",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "construct": 5
+  }
+ },
+ "S11_over_threshold_is_flagged": {
+  "expected": "accepted",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "accepted": 5
+  }
+ },
+ "S12_encrypt_to_non_regulator_key": {
+  "expected": "construct",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "construct": 5
+  }
+ },
+ "S13_ciphertext_substitution": {
+  "expected": "detected",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "detected": 5
+  }
+ },
+ "S14_tampered_proof": {
+  "expected": "send",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "send": 5
+  }
+ },
+ "S15a_root_update_operator_only": {
+  "expected": "send",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "send": 5
+  }
+ },
+ "S15b_root_update_regulator_only": {
+  "expected": "send",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "send": 5
+  }
+ },
+ "S15c_root_update_impostor_regulator": {
+  "expected": "construct",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "construct": 5
+  }
+ },
+ "S16_front_running_contention": {
+  "expected": "send",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "send": 5
+  }
+ },
+ "S17_uint64_overflow_quantity": {
+  "expected": "construct",
+  "attempts": 5,
+  "pass": 5,
+  "stages": {
+   "construct": 5
+  }
+ }
+}
+=== 2026-12-13T17:57:02Z original suite D1 (proofs on)
+--------------------------------------------------
+ Experiment 4: Security Validation (real contract)
+--------------------------------------------------
+
+  [PASS] Wrong Verification Key -- Rejected ✅
+[data_source=arcos_real] Loaded 1889 real records from data/arcos_raw_sample.csv
+Compiling PharmaTraceContract (proofsEnabled: true)...
+Deploying contract + setting manufacturer root + nullifier root...
+
+  [PASS] Tampered Commitment -- Rejected ✅
+  [PASS] Past / Stale Expiry Slot -- Rejected ✅
+  [PASS] Unauthorized Manufacturer -- Rejected ✅
+  [PASS] Unauthorized Root Update -- Rejected ✅
+  [PASS] Manufacturer / Wallet Mismatch -- Rejected ✅
+  [PASS] Replay (Double-Spend) -- Rejected ✅
+  [PASS] Stale Witness -- Rejected ✅
+  [PASS] CID / Ciphertext Substitution -- Rejected ✅
+  [PASS] Wrong Encryption Key -- Decryption Failed Securely ✅
+  [PASS] Wrong Authentication Tag -- Decryption Failed Securely ✅
+  [PASS] Integer Boundary (UInt64 Overflow) -- Rejected ✅
+
+==================================================
+┌─────────┬──────────────────────────────────────┬──────────────────────────────┬─────────────────────────────────┐
+│ (index) │ Attack                               │ Expected                     │ Result                          │
+├─────────┼──────────────────────────────────────┼──────────────────────────────┼─────────────────────────────────┤
+│ 0       │ 'Wrong Verification Key'             │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 1       │ 'Tampered Commitment'                │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 2       │ 'Past / Stale Expiry Slot'           │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 3       │ 'Unauthorized Manufacturer'          │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 4       │ 'Unauthorized Root Update'           │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 5       │ 'Manufacturer / Wallet Mismatch'     │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 6       │ 'Replay (Double-Spend)'              │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 7       │ 'Stale Witness'                      │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 8       │ 'CID / Ciphertext Substitution'      │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 9       │ 'Wrong Encryption Key'               │ 'Decryption Failed Securely' │ 'Decryption Failed Securely ✅' │
+│ 10      │ 'Wrong Authentication Tag'           │ 'Decryption Failed Securely' │ 'Decryption Failed Securely ✅' │
+│ 11      │ 'Integer Boundary (UInt64 Overflow)' │ 'Rejected'                   │ 'Rejected ✅'                   │
+└─────────┴──────────────────────────────────────┴──────────────────────────────┴─────────────────────────────────┘
+
+Success Rate: 12/12
+All scenarios behaved as expected.
+
+✅ Results saved to results/v2/security-v1/d1/exp4_security_results.json
+=== 2026-12-13T17:58:14Z original suite D2 (proofs on)
+--------------------------------------------------
+ Experiment 4: Security Validation (real contract)
+--------------------------------------------------
+
+  [PASS] Wrong Verification Key -- Rejected ✅
+[data_source=arcos_real] Loaded 6278 real records from data/arcos_sample2_hydrocodone_wv.csv
+Compiling PharmaTraceContract (proofsEnabled: true)...
+Deploying contract + setting manufacturer root + nullifier root...
+
+  [PASS] Tampered Commitment -- Rejected ✅
+  [PASS] Past / Stale Expiry Slot -- Rejected ✅
+  [PASS] Unauthorized Manufacturer -- Rejected ✅
+  [PASS] Unauthorized Root Update -- Rejected ✅
+  [PASS] Manufacturer / Wallet Mismatch -- Rejected ✅
+  [PASS] Replay (Double-Spend) -- Rejected ✅
+  [PASS] Stale Witness -- Rejected ✅
+  [PASS] CID / Ciphertext Substitution -- Rejected ✅
+  [PASS] Wrong Encryption Key -- Decryption Failed Securely ✅
+  [PASS] Wrong Authentication Tag -- Decryption Failed Securely ✅
+  [PASS] Integer Boundary (UInt64 Overflow) -- Rejected ✅
+
+==================================================
+┌─────────┬──────────────────────────────────────┬──────────────────────────────┬─────────────────────────────────┐
+│ (index) │ Attack                               │ Expected                     │ Result                          │
+├─────────┼──────────────────────────────────────┼──────────────────────────────┼─────────────────────────────────┤
+│ 0       │ 'Wrong Verification Key'             │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 1       │ 'Tampered Commitment'                │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 2       │ 'Past / Stale Expiry Slot'           │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 3       │ 'Unauthorized Manufacturer'          │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 4       │ 'Unauthorized Root Update'           │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 5       │ 'Manufacturer / Wallet Mismatch'     │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 6       │ 'Replay (Double-Spend)'              │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 7       │ 'Stale Witness'                      │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 8       │ 'CID / Ciphertext Substitution'      │ 'Rejected'                   │ 'Rejected ✅'                   │
+│ 9       │ 'Wrong Encryption Key'               │ 'Decryption Failed Securely' │ 'Decryption Failed Securely ✅' │
+│ 10      │ 'Wrong Authentication Tag'           │ 'Decryption Failed Securely' │ 'Decryption Failed Securely ✅' │
+│ 11      │ 'Integer Boundary (UInt64 Overflow)' │ 'Rejected'                   │ 'Rejected ✅'                   │
+└─────────┴──────────────────────────────────────┴──────────────────────────────┴─────────────────────────────────┘
+
+Success Rate: 12/12
+All scenarios behaved as expected.
+
+✅ Results saved to results/v2/security-v1/d2/exp4_security_results.json
+=== 2026-12-13T17:59:20Z signature baseline
+{"trial":0,"warmup":true,"dataset":1,"recordIndex":1244,"constructMs":8.3,"proveMs":0.2,"signSendMs":54.9,"totalMs":63.5}
+{"trial":1,"warmup":true,"dataset":1,"recordIndex":212,"constructMs":6.9,"proveMs":0.1,"signSendMs":53.6,"totalMs":60.6}
+{"trial":2,"warmup":false,"dataset":1,"recordIndex":76,"constructMs":6.9,"proveMs":0.1,"signSendMs":53,"totalMs":60}
+{"trial":3,"warmup":false,"dataset":1,"recordIndex":685,"constructMs":6.7,"proveMs":0.2,"signSendMs":52.5,"totalMs":59.4}
+{"trial":4,"warmup":false,"dataset":1,"recordIndex":1785,"constructMs":6.4,"proveMs":0.1,"signSendMs":52.5,"totalMs":59}
+{"trial":5,"warmup":false,"dataset":1,"recordIndex":1797,"constructMs":6.5,"proveMs":0.1,"signSendMs":51.4,"totalMs":58}
+{"trial":6,"warmup":false,"dataset":1,"recordIndex":1173,"constructMs":6.4,"proveMs":0.3,"signSendMs":51,"totalMs":57.7}
+{"trial":7,"warmup":false,"dataset":1,"recordIndex":281,"constructMs":6.5,"proveMs":0.1,"signSendMs":51.3,"totalMs":57.9}
+{"trial":8,"warmup":false,"dataset":1,"recordIndex":1476,"constructMs":6.5,"proveMs":0.1,"signSendMs":50.9,"totalMs":57.5}
+{"trial":9,"warmup":false,"dataset":1,"recordIndex":486,"constructMs":6.1,"proveMs":0.1,"signSendMs":50.5,"totalMs":56.7}
+{"trial":10,"warmup":false,"dataset":1,"recordIndex":903,"constructMs":6.5,"proveMs":0.1,"signSendMs":51.3,"totalMs":57.9}
+{"trial":11,"warmup":false,"dataset":2,"recordIndex":1084,"constructMs":6.5,"proveMs":0.1,"signSendMs":50.8,"totalMs":57.4}
+{"trial":12,"warmup":false,"dataset":2,"recordIndex":5064,"constructMs":6.4,"proveMs":0.1,"signSendMs":50,"totalMs":56.4}
+{"trial":13,"warmup":false,"dataset":2,"recordIndex":3244,"constructMs":6.1,"proveMs":0.1,"signSendMs":49.9,"totalMs":56.1}
+{"trial":14,"warmup":false,"dataset":2,"recordIndex":4109,"constructMs":6.2,"proveMs":0.1,"signSendMs":49.6,"totalMs":55.9}
+{"trial":15,"warmup":false,"dataset":2,"recordIndex":4964,"constructMs":6.1,"proveMs":0.2,"signSendMs":49.4,"totalMs":55.7}
+{"trial":16,"warmup":false,"dataset":2,"recordIndex":1640,"constructMs":6.1,"proveMs":0.1,"signSendMs":51.2,"totalMs":57.4}
+{"trial":17,"warmup":false,"dataset":2,"recordIndex":766,"constructMs":6.4,"proveMs":0.1,"signSendMs":49.7,"totalMs":56.2}
+{"trial":18,"warmup":false,"dataset":2,"recordIndex":2375,"constructMs":6.1,"proveMs":0.1,"signSendMs":49.6,"totalMs":55.8}
+{"trial":19,"warmup":false,"dataset":2,"recordIndex":5285,"constructMs":6.1,"proveMs":0.1,"signSendMs":49.9,"totalMs":56.1}
+{"trial":20,"warmup":false,"dataset":2,"recordIndex":5016,"constructMs":6.1,"proveMs":0.1,"signSendMs":49.5,"totalMs":55.7}
+{"trial":21,"warmup":false,"dataset":2,"recordIndex":3107,"constructMs":6.1,"proveMs":0.1,"signSendMs":49.2,"totalMs":55.4}
+=== 2026-12-13T17:59:21Z full-dataset registration
+SCHNORR BACKTRACE:
+D1: 500 processed, 7 flagged
+D1: 1000 processed, 8 flagged
+SCHNORR BACKTRACE:
+D1: 1500 processed, 14 flagged
+SCHNORR BACKTRACE:
+SCHNORR BACKTRACE:
+D2: 500 processed, 2 flagged
+D2: 1000 processed, 12 flagged
+D2: 1500 processed, 15 flagged
+D2: 2000 processed, 18 flagged
+SCHNORR BACKTRACE:
+D2: 2500 processed, 22 flagged
+D2: 3000 processed, 24 flagged
+SCHNORR BACKTRACE:
+D2: 3500 processed, 29 flagged
+D2: 4000 processed, 32 flagged
+D2: 4500 processed, 35 flagged
+D2: 5000 processed, 43 flagged
+SCHNORR BACKTRACE:
+D2: 5500 processed, 52 flagged
+D2: 6000 processed, 53 flagged
+{
+ "seed": 99,
+ "proofsEnabled": false,
+ "datasets": {
+  "1": {
+   "records": 1889,
+   "registered": 1889,
+   "rejected": 0,
+   "flagged": 16,
+   "meanTxMs": 248.9
+  },
+  "2": {
+   "records": 6278,
+   "registered": 6278,
+   "rejected": 0,
+   "flagged": 57,
+   "meanTxMs": 249.3
+  }
+ },
+ "registryLengthAfter": "8168",
+ "reportedEventsOnChain": 8167,
+ "flaggedEventsOnChain": 73,
+ "failures": [],
+ "totalSeconds": 2132.6
+}
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+=== 2026-12-13T18:34:56Z done
+=== 2026-12-13T18:35:28Z ladder rerun authH6 (authH4 impossible: 24 reporters > 2^4/2 leaves)
+[round 1] 1/39 pos2660
+  already done, skipping
+[round 1] 2/39 regH16
+  already done, skipping
+[round 1] 3/39 regH32
+  already done, skipping
+[round 1] 4/39 C
+  already done, skipping
+[round 1] 5/39 pos1339
+  already done, skipping
+[round 1] 6/39 authH16
+  already done, skipping
+[round 1] 7/39 authH20
+  already done, skipping
+[round 1] 8/39 pos59
+  already done, skipping
+[round 1] 9/39 D_B
+  already done, skipping
+[round 1] 10/39 T
+  already done, skipping
+[round 1] 11/39 C_auth
+  already done, skipping
+[round 1] 12/39 authH32
+  already done, skipping
+[round 1] 13/39 authH12
+  already done, skipping
+[round 1] 14/39 B
+  already done, skipping
+[round 1] 15/39 pos300
+  already done, skipping
+[round 1] 16/39 pos2704
+  already done, skipping
+[round 1] 17/39 D_reg
+  already done, skipping
+[round 1] 18/39 D
+  already done, skipping
+[round 1] 19/39 A
+  already done, skipping
+[round 1] 20/39 authH24
+  already done, skipping
+[round 1] 21/39 pos16
+  already done, skipping
+[round 1] 22/39 D_thr
+  already done, skipping
+[round 1] 23/39 pos656
+  already done, skipping
+[round 1] 24/39 pos140
+  already done, skipping
+[round 1] 25/39 pos1300
+  already done, skipping
+[round 1] 26/39 pos144
+  already done, skipping
+[round 1] 27/39 C_null
+  already done, skipping
+[round 1] 28/39 pos1
+  already done, skipping
+[round 1] 29/39 authH8
+  already done, skipping
+[round 1] 30/39 regH40
+  already done, skipping
+[round 1] 31/39 authH6
+~/zkpt-work/node_modules/o1js/dist/node/bindings/compiled/_node_bindings/o1js_node.bc.cjs:6761
+         throw err;
+         ^
+
+Error: index 32 is out of range for 32 leaves.
+    at MerkleTree.setLeaf (file://~/zkpt-work/node_modules/o1js/dist/node/lib/provable/merkle-tree.js:83:19)
+    at file://~/zkpt-work/experiments/v2/config-runner.js:71:42
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+Node.js v22.23.1
+!! authH6 exited with 7
+[round 1] 32/39 pos640
+  already done, skipping
+[round 1] 33/39 pos5390
+  already done, skipping
+[round 1] 34/39 regH24
+  already done, skipping
+[round 1] 35/39 pos15
+  already done, skipping
+[round 1] 36/39 pos55
+  already done, skipping
+[round 1] 37/39 D_auth
+  already done, skipping
+[round 1] 38/39 pos315
+  already done, skipping
+[round 1] 39/39 regH48
+  already done, skipping
+[round 2] 1/39 D_thr
+  already done, skipping
+[round 2] 2/39 pos5390
+  already done, skipping
+[round 2] 3/39 pos140
+  already done, skipping
+[round 2] 4/39 C_null
+  already done, skipping
+[round 2] 5/39 pos59
+  already done, skipping
+[round 2] 6/39 D_B
+  already done, skipping
+[round 2] 7/39 authH20
+  already done, skipping
+[round 2] 8/39 authH6
+~/zkpt-work/node_modules/o1js/dist/node/bindings/compiled/_node_bindings/o1js_node.bc.cjs:6761
+         throw err;
+         ^
+
+Error: index 32 is out of range for 32 leaves.
+    at MerkleTree.setLeaf (file://~/zkpt-work/node_modules/o1js/dist/node/lib/provable/merkle-tree.js:83:19)
+    at file://~/zkpt-work/experiments/v2/config-runner.js:71:42
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+Node.js v22.23.1
+!! authH6 exited with 7
+[round 2] 9/39 D_reg
+  already done, skipping
+[round 2] 10/39 pos315
+  already done, skipping
+[round 2] 11/39 pos55
+  already done, skipping
+[round 2] 12/39 pos144
+  already done, skipping
+[round 2] 13/39 regH40
+  already done, skipping
+[round 2] 14/39 pos2660
+  already done, skipping
+[round 2] 15/39 authH16
+  already done, skipping
+[round 2] 16/39 pos656
+  already done, skipping
+[round 2] 17/39 regH32
+  already done, skipping
+[round 2] 18/39 regH16
+  already done, skipping
+[round 2] 19/39 pos16
+  already done, skipping
+[round 2] 20/39 T
+  already done, skipping
+[round 2] 21/39 authH32
+  already done, skipping
+[round 2] 22/39 pos300
+  already done, skipping
+[round 2] 23/39 regH24
+  already done, skipping
+[round 2] 24/39 pos640
+  already done, skipping
+[round 2] 25/39 authH12
+  already done, skipping
+[round 2] 26/39 pos1
+  already done, skipping
+[round 2] 27/39 C_auth
+  already done, skipping
+[round 2] 28/39 pos2704
+  already done, skipping
+[round 2] 29/39 pos1339
+  already done, skipping
+[round 2] 30/39 regH48
+  already done, skipping
+[round 2] 31/39 pos1300
+  already done, skipping
+[round 2] 32/39 C
+  already done, skipping
+[round 2] 33/39 B
+  already done, skipping
+[round 2] 34/39 authH8
+  already done, skipping
+[round 2] 35/39 D
+  already done, skipping
+[round 2] 36/39 pos15
+  already done, skipping
+[round 2] 37/39 D_auth
+  already done, skipping
+[round 2] 38/39 authH24
+  already done, skipping
+[round 2] 39/39 A
+  already done, skipping
+[round 1] 1/39 pos2660
+  already done, skipping
+[round 1] 2/39 regH16
+  already done, skipping
+[round 1] 3/39 regH32
+  already done, skipping
+[round 1] 4/39 C
+  already done, skipping
+[round 1] 5/39 pos1339
+  already done, skipping
+[round 1] 6/39 authH16
+  already done, skipping
+[round 1] 7/39 authH20
+  already done, skipping
+[round 1] 8/39 pos59
+  already done, skipping
+[round 1] 9/39 D_B
+  already done, skipping
+[round 1] 10/39 T
+  already done, skipping
+[round 1] 11/39 C_auth
+  already done, skipping
+[round 1] 12/39 authH32
+  already done, skipping
+[round 1] 13/39 authH12
+  already done, skipping
+[round 1] 14/39 B
+  already done, skipping
+[round 1] 15/39 pos300
+  already done, skipping
+[round 1] 16/39 pos2704
+  already done, skipping
+[round 1] 17/39 D_reg
+  already done, skipping
+[round 1] 18/39 D
+  already done, skipping
+[round 1] 19/39 A
+  already done, skipping
+[round 1] 20/39 authH24
+  already done, skipping
+[round 1] 21/39 pos16
+  already done, skipping
+[round 1] 22/39 D_thr
+  already done, skipping
+[round 1] 23/39 pos656
+  already done, skipping
+[round 1] 24/39 pos140
+  already done, skipping
+[round 1] 25/39 pos1300
+  already done, skipping
+[round 1] 26/39 pos144
+  already done, skipping
+[round 1] 27/39 C_null
+  already done, skipping
+[round 1] 28/39 pos1
+  already done, skipping
+[round 1] 29/39 authH8
+  already done, skipping
+[round 1] 30/39 regH40
+  already done, skipping
+[round 1] 31/39 authH6
+authH6 r1 warm 0 prove=11221.8ms
+authH6 r1 timed 1 prove=10717.9ms
+authH6 r1 timed 2 prove=11311.5ms
+authH6 r1 timed 3 prove=10275.7ms
+authH6 r1 timed 4 prove=10710.2ms
+authH6 r1 timed 5 prove=10038.6ms
+[round 1] 32/39 pos640
+  already done, skipping
+[round 1] 33/39 pos5390
+  already done, skipping
+[round 1] 34/39 regH24
+  already done, skipping
+[round 1] 35/39 pos15
+  already done, skipping
+[round 1] 36/39 pos55
+  already done, skipping
+[round 1] 37/39 D_auth
+  already done, skipping
+[round 1] 38/39 pos315
+  already done, skipping
+[round 1] 39/39 regH48
+  already done, skipping
+[round 2] 1/39 D_thr
+  already done, skipping
+[round 2] 2/39 pos5390
+  already done, skipping
+[round 2] 3/39 pos140
+  already done, skipping
+[round 2] 4/39 C_null
+  already done, skipping
+[round 2] 5/39 pos59
+  already done, skipping
+[round 2] 6/39 D_B
+  already done, skipping
+[round 2] 7/39 authH20
+  already done, skipping
+[round 2] 8/39 authH6
+authH6 r2 warm 0 prove=9812.2ms
+authH6 r2 timed 1 prove=7063.6ms
+authH6 r2 timed 2 prove=10881.9ms
+authH6 r2 timed 3 prove=9671.6ms
+authH6 r2 timed 4 prove=10089.3ms
+authH6 r2 timed 5 prove=10326.5ms
+[round 2] 9/39 D_reg
+  already done, skipping
+[round 2] 10/39 pos315
+  already done, skipping
+[round 2] 11/39 pos55
+  already done, skipping
+[round 2] 12/39 pos144
+  already done, skipping
+[round 2] 13/39 regH40
+  already done, skipping
+[round 2] 14/39 pos2660
+  already done, skipping
+[round 2] 15/39 authH16
+  already done, skipping
+[round 2] 16/39 pos656
+  already done, skipping
+[round 2] 17/39 regH32
+  already done, skipping
+[round 2] 18/39 regH16
+  already done, skipping
+[round 2] 19/39 pos16
+  already done, skipping
+[round 2] 20/39 T
+  already done, skipping
+[round 2] 21/39 authH32
+  already done, skipping
+[round 2] 22/39 pos300
+  already done, skipping
+[round 2] 23/39 regH24
+  already done, skipping
+[round 2] 24/39 pos640
+  already done, skipping
+[round 2] 25/39 authH12
+  already done, skipping
+[round 2] 26/39 pos1
+  already done, skipping
+[round 2] 27/39 C_auth
+  already done, skipping
+[round 2] 28/39 pos2704
+  already done, skipping
+[round 2] 29/39 pos1339
+  already done, skipping
+[round 2] 30/39 regH48
+  already done, skipping
+[round 2] 31/39 pos1300
+  already done, skipping
+[round 2] 32/39 C
+  already done, skipping
+[round 2] 33/39 B
+  already done, skipping
+[round 2] 34/39 authH8
+  already done, skipping
+[round 2] 35/39 D
+  already done, skipping
+[round 2] 36/39 pos15
+  already done, skipping
+[round 2] 37/39 D_auth
+  already done, skipping
+[round 2] 38/39 authH24
+  already done, skipping
+[round 2] 39/39 A
+  already done, skipping

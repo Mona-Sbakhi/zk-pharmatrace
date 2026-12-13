@@ -68,7 +68,8 @@ const registry = new RegistryCls();
 let sweepTree = null;
 if (has('merklePath')) {
   sweepTree = new MerkleTree(authHeight);
-  for (let i = 0; i < 64; i++) sweepTree.setLeaf(BigInt(i), Poseidon.hash([Poseidon.hash([Field(i + 1)])]));
+  const fill = Math.min(64, 2 ** (authHeight - 1)); // tree capacity is 2^(h-1); path length, not fill, sets the circuit
+  for (let i = 0; i < fill; i++) sweepTree.setLeaf(BigInt(i), Poseidon.hash([Poseidon.hash([Field(i + 1)])]));
 }
 
 const authRoot = has('authSender') ? v1Tree.getRoot() : has('merklePath') ? sweepTree.getRoot() : v2Tree.getRoot();
@@ -180,7 +181,7 @@ for (let t = 0; t < n + warmups; t++) {
   const g3 = performance.now();
   b.after?.();
   const trial = {
-    config: name, round, trial: t, warmup: t < warmups, startedAt,
+    config: name, round, attempt: Number(process.env.WATCHDOG_ATTEMPT ?? 1), trial: t, warmup: t < warmups, startedAt,
     dataset: record._dataset, recordIndex: record._index,
     constructMs: ms(g0, g1), proveMs: ms(g1, g2), signSendMs: ms(g2, g3), peakRssMB: rss.peakMB(),
   };

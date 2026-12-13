@@ -1,0 +1,60 @@
+{
+  "name": "authH12",
+  "components": [
+    "merklePath"
+  ],
+  "params": {
+    "authHeight": 12
+  },
+  "round": 2,
+  "seed": 2026225,
+  "rows": 581,
+  "nominalDomainLog2": 10,
+  "compileMs": 4090.7,
+  "compilePeakMB": 700.8,
+  "processMaxRssMB": 1113.8,
+  "proveMs": [
+    10464,
+    10791.8,
+    9442.7,
+    10020.8,
+    11013.1
+  ],
+  "environment": {
+    "captured_at": "2026-12-13T16:48:06.300Z",
+    "hostname_hash": "f504f60f",
+    "platform": "darwin",
+    "os_release": "25.5.0",
+    "os_product": "26.5.2",
+    "arch": "arm64",
+    "cpu_model": "Apple M5 Pro",
+    "logical_cpus": 15,
+    "available_parallelism": 15,
+    "total_mem_gb": 24,
+    "hw_model": "Mac17,9",
+    "perf_levels": [
+      "5",
+      "10"
+    ],
+    "power_source": "Now drawing from 'AC Power'",
+    "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "node_version": "v22.23.1",
+    "o1js_version": "1.9.1",
+    "uv_threadpool_size": null,
+    "harness": "config-runner",
+    "spec": {
+      "name": "authH12",
+      "components": [
+        "merklePath"
+      ],
+      "params": {
+        "authHeight": 12
+      },
+      "n": 5,
+      "warmups": 1,
+      "seed": 2026225,
+      "out": "results/v2/ladder",
+      "round": 2
+    }
+  }
+}
