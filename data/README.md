@@ -15,3 +15,5 @@ SHA-256 of the files used in the paper, to check that a new download matches:
 ```
 
 A new export may differ in row order or formatting and then has a different checksum; the record counts above should still match. The trial logs in `results/` refer to records only by their index in these files.
+
+Publications using these data must cite them. The citation the portal asks for is: Evans, William N., Ethan M.J. Lieber, Rebecca Margolit, Brendan Perry, The Wilson Sheehan Lab for Economic Opportunities, and The Lucy Family Institute for Data and Society. ARCOS Individual Transaction Files, Version 1.0. South Bend, IN, 2023.
