@@ -40,3 +40,7 @@ paper/diffbuild/latexdiff.err
 
 # Watchdog/resume test with fabricated timings (never analysed)
 scratch/fakeres/
+
+# ARCOS transaction-level extracts: portal terms allow publishing aggregate results only (see data/README.md)
+data/arcos_*.csv
+data/arcos_*.tsv

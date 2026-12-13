@@ -99,7 +99,7 @@ comment in `Dockerfile`).
 ```
 ZK_PharmaTrace/
 ├── contracts/                    # PharmaTraceContract + trivial proving-floor contract
-├── data/                         # ARCOS CSVs + unit-consistent loader/mapper
+├── data/                         # Loader/mapper; ARCOS CSVs not included (see data/README.md)
 ├── experiments/                  # AES, IPFS, A/B/C, B0, end-to-end, security
 ├── figures/                      # Publication PNGs + native Excel chart workbook
 ├── legacy/                       # Historical standalone ZkProgram ablations
