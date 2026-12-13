@@ -129,7 +129,8 @@ async function main() {
   const authorizedDeaNos = buildAuthorizedManufacturerSet(sourceRecords, 3);
   const authorizedManufacturerIds = authorizedDeaNos.map((dea) => encodeToUInt64Safe(`DEA:${dea}`));
 
-  const Local = await Mina.LocalBlockchain({ proofsEnabled: false });
+  const PROOFS = process.env.PROOFS === '1'; // revised campaign runs the suite with real proofs
+  const Local = await Mina.LocalBlockchain({ proofsEnabled: PROOFS });
   Mina.setActiveInstance(Local);
 
   const deployerKey = Local.testAccounts[0].key;
@@ -154,8 +155,8 @@ async function main() {
   const unauthorizedRecords = sourceRecords.filter((r) => !authorizedDeaNos.includes(r.reporterDeaNo));
   if (eligibleRecords.length === 0) throw new Error('No eligible (authorized) records found in sample.');
 
-  console.log('Compiling PharmaTraceContract (proofsEnabled: false -- logic-only)...');
-  await PharmaTraceContract.compile({ proofsEnabled: false });
+  console.log(`Compiling PharmaTraceContract (proofsEnabled: ${PROOFS})...`);
+  await PharmaTraceContract.compile({ proofsEnabled: PROOFS });
 
   const zkAppPrivateKey = PrivateKey.random();
   const zkAppAddress = zkAppPrivateKey.toPublicKey();

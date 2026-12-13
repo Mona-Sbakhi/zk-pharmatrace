@@ -1,0 +1,9 @@
+{"session":0,"seed":5,"order":0,"warmup":true,"startedAt":"2026-12-13T13:31:23.082Z","circuit":"A","dataset":1,"recordIndex":666,"constructMs":15.2,"proveMs":11648.5,"signSendMs":419,"peakRssMB":1676.4}
+{"session":0,"seed":5,"order":1,"warmup":true,"startedAt":"2026-12-13T13:31:35.166Z","circuit":"B","dataset":2,"recordIndex":2341,"constructMs":18,"proveMs":12745.2,"signSendMs":431.4,"peakRssMB":1734.8}
+{"session":0,"seed":5,"order":2,"warmup":true,"startedAt":"2026-12-13T13:31:48.364Z","circuit":"C","dataset":1,"recordIndex":336,"constructMs":375.5,"proveMs":13908.6,"signSendMs":459.2,"peakRssMB":1880}
+{"session":0,"seed":5,"order":3,"warmup":false,"startedAt":"2026-12-13T13:32:03.159Z","circuit":"C","dataset":2,"recordIndex":795,"constructMs":355.4,"proveMs":12856.6,"signSendMs":454.6,"peakRssMB":1890.9}
+{"session":0,"seed":5,"order":4,"warmup":false,"startedAt":"2026-12-13T13:32:16.877Z","circuit":"C","dataset":1,"recordIndex":978,"constructMs":362,"proveMs":12447,"signSendMs":446.9,"peakRssMB":1939.4}
+{"session":0,"seed":5,"order":5,"warmup":false,"startedAt":"2026-12-13T13:32:30.185Z","circuit":"B","dataset":2,"recordIndex":3350,"constructMs":14.8,"proveMs":10995.6,"signSendMs":420.8,"peakRssMB":1915.2}
+{"session":0,"seed":5,"order":6,"warmup":false,"startedAt":"2026-12-13T13:32:41.620Z","circuit":"A","dataset":2,"recordIndex":4301,"constructMs":14.7,"proveMs":11129.7,"signSendMs":421.5,"peakRssMB":1606.9}
+{"session":0,"seed":5,"order":7,"warmup":false,"startedAt":"2026-12-13T13:32:53.187Z","circuit":"B","dataset":1,"recordIndex":1887,"constructMs":15.4,"proveMs":11889.6,"signSendMs":415.9,"peakRssMB":1609}
+{"session":0,"seed":5,"order":8,"warmup":false,"startedAt":"2026-12-13T13:33:05.510Z","circuit":"A","dataset":1,"recordIndex":1655,"constructMs":14.7,"proveMs":10529.7,"signSendMs":429.6,"peakRssMB":1610.7}

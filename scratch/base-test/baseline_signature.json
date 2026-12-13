@@ -1,0 +1,91 @@
+{
+  "seed": 5,
+  "n": 4,
+  "trials": [
+    {
+      "trial": 0,
+      "warmup": true,
+      "dataset": 1,
+      "recordIndex": 1244,
+      "constructMs": 8.7,
+      "proveMs": 0.3,
+      "signSendMs": 60.7,
+      "totalMs": 69.7
+    },
+    {
+      "trial": 1,
+      "warmup": true,
+      "dataset": 1,
+      "recordIndex": 212,
+      "constructMs": 7.7,
+      "proveMs": 0.2,
+      "signSendMs": 58,
+      "totalMs": 65.8
+    },
+    {
+      "trial": 2,
+      "warmup": false,
+      "dataset": 1,
+      "recordIndex": 76,
+      "constructMs": 7.7,
+      "proveMs": 0.2,
+      "signSendMs": 57.2,
+      "totalMs": 65.1
+    },
+    {
+      "trial": 3,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 1084,
+      "constructMs": 7.7,
+      "proveMs": 0.2,
+      "signSendMs": 57.4,
+      "totalMs": 65.2
+    },
+    {
+      "trial": 4,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 5064,
+      "constructMs": 7.8,
+      "proveMs": 0.1,
+      "signSendMs": 56.5,
+      "totalMs": 64.4
+    },
+    {
+      "trial": 5,
+      "warmup": false,
+      "dataset": 2,
+      "recordIndex": 3244,
+      "constructMs": 7.2,
+      "proveMs": 0.1,
+      "signSendMs": 56.6,
+      "totalMs": 64
+    }
+  ],
+  "environment": {
+    "captured_at": "2026-12-13T13:41:29.296Z",
+    "hostname_hash": "THViYmFk",
+    "platform": "darwin",
+    "os_release": "25.5.0",
+    "os_product": "26.5.2",
+    "arch": "arm64",
+    "cpu_model": "Apple M5 Pro",
+    "logical_cpus": 15,
+    "available_parallelism": 15,
+    "total_mem_gb": 24,
+    "hw_model": "Mac17,9",
+    "perf_levels": [
+      "5",
+      "10"
+    ],
+    "power_source": "Now drawing from 'Battery Power'",
+    "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "node_version": "v22.23.1",
+    "o1js_version": "1.9.1",
+    "uv_threadpool_size": null,
+    "harness": "baseline-signature",
+    "seed": 5,
+    "n": 4
+  }
+}

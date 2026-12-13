@@ -1,0 +1,184 @@
+{
+  "seed": 12,
+  "R": 1,
+  "proofsEnabled": true,
+  "summary": {
+    "S01_valid_event": {
+      "expected": "accepted",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "accepted": 1
+      }
+    },
+    "S02_duplicate_event_fresh_nonce": {
+      "expected": "construct",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "construct": 1
+      }
+    },
+    "S03_exact_replay": {
+      "expected": "send",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "send": 1
+      }
+    },
+    "S04_unenrolled_reporter": {
+      "expected": "construct",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "construct": 1
+      }
+    },
+    "S05_enrolled_id_wrong_key": {
+      "expected": "construct",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "construct": 1
+      }
+    },
+    "S06_nullifier_key_swap": {
+      "expected": "construct",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "construct": 1
+      }
+    },
+    "S07_signature_for_other_event": {
+      "expected": "construct",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "construct": 1
+      }
+    },
+    "S08_stale_expiry_slot": {
+      "expected": "construct",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "construct": 1
+      }
+    },
+    "S09_date_slot_mismatch": {
+      "expected": "construct",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "construct": 1
+      }
+    },
+    "S10_threshold_misstated": {
+      "expected": "construct",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "construct": 1
+      }
+    },
+    "S11_over_threshold_is_flagged": {
+      "expected": "accepted",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "accepted": 1
+      }
+    },
+    "S12_encrypt_to_non_regulator_key": {
+      "expected": "construct",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "construct": 1
+      }
+    },
+    "S13_ciphertext_substitution": {
+      "expected": "detected",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "detected": 1
+      }
+    },
+    "S14_tampered_proof": {
+      "expected": "send",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "send": 1
+      }
+    },
+    "S15a_root_update_operator_only": {
+      "expected": "send",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "send": 1
+      }
+    },
+    "S15b_root_update_regulator_only": {
+      "expected": "send",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "send": 1
+      }
+    },
+    "S15c_root_update_impostor_regulator": {
+      "expected": "construct",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "construct": 1
+      }
+    },
+    "S16_front_running_contention": {
+      "expected": "send",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "send": 1
+      }
+    },
+    "S17_uint64_overflow_quantity": {
+      "expected": "construct",
+      "attempts": 1,
+      "pass": 1,
+      "stages": {
+        "construct": 1
+      }
+    }
+  },
+  "environment": {
+    "captured_at": "2026-12-13T13:37:27.875Z",
+    "hostname_hash": "THViYmFk",
+    "platform": "darwin",
+    "os_release": "25.5.0",
+    "os_product": "26.5.2",
+    "arch": "arm64",
+    "cpu_model": "Apple M5 Pro",
+    "logical_cpus": 15,
+    "available_parallelism": 15,
+    "total_mem_gb": 24,
+    "hw_model": "Mac17,9",
+    "perf_levels": [
+      "5",
+      "10"
+    ],
+    "power_source": "Now drawing from 'Battery Power'",
+    "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "node_version": "v22.23.1",
+    "o1js_version": "1.9.1",
+    "uv_threadpool_size": null,
+    "harness": "security-v2",
+    "seed": 12,
+    "R": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "pos1300",
+  "components": [
+    "poseidonChain"
+  ],
+  "params": {
+    "hashes": 1300
+  },
+  "round": 1,
+  "seed": 3,
+  "rows": 15927,
+  "nominalDomainLog2": 14,
+  "compileMs": 9285.5,
+  "compilePeakMB": 1395.6,
+  "processMaxRssMB": 1913.2,
+  "proveMs": [
+    13624.7
+  ],
+  "environment": {
+    "captured_at": "2026-12-13T13:29:19.088Z",
+    "hostname_hash": "THViYmFk",
+    "platform": "darwin",
+    "os_release": "25.5.0",
+    "os_product": "26.5.2",
+    "arch": "arm64",
+    "cpu_model": "Apple M5 Pro",
+    "logical_cpus": 15,
+    "available_parallelism": 15,
+    "total_mem_gb": 24,
+    "hw_model": "Mac17,9",
+    "perf_levels": [
+      "5",
+      "10"
+    ],
+    "power_source": "Now drawing from 'Battery Power'",
+    "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "node_version": "v22.23.1",
+    "o1js_version": "1.9.1",
+    "uv_threadpool_size": null,
+    "harness": "config-runner",
+    "spec": {
+      "name": "pos1300",
+      "components": [
+        "poseidonChain"
+      ],
+      "params": {
+        "hashes": 1300
+      },
+      "n": 1,
+      "warmups": 1,
+      "seed": 3,
+      "out": "scratch/test-out"
+    }
+  }
+}

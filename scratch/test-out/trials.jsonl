@@ -1,0 +1,6 @@
+{"config":"C","round":1,"trial":0,"warmup":true,"startedAt":"2026-12-13T13:28:04.661Z","dataset":1,"recordIndex":353,"constructMs":375.3,"proveMs":13064.9,"signSendMs":473.6,"peakRssMB":1533.4}
+{"config":"C","round":1,"trial":1,"warmup":false,"startedAt":"2026-12-13T13:28:18.625Z","dataset":2,"recordIndex":222,"constructMs":355.5,"proveMs":13375.6,"signSendMs":478.1,"peakRssMB":1585.9}
+{"config":"D","round":1,"trial":0,"warmup":true,"startedAt":"2026-12-13T13:28:53.050Z","dataset":1,"recordIndex":353,"constructMs":207.9,"proveMs":12609.6,"signSendMs":439.8,"peakRssMB":1104.6}
+{"config":"D","round":1,"trial":1,"warmup":false,"startedAt":"2026-12-13T13:29:06.358Z","dataset":2,"recordIndex":222,"constructMs":205.8,"proveMs":11905,"signSendMs":440.1,"peakRssMB":1181.4}
+{"config":"pos1300","round":1,"trial":0,"warmup":true,"startedAt":"2026-12-13T13:29:42.511Z","dataset":1,"recordIndex":353,"constructMs":705.4,"proveMs":14205.7,"signSendMs":436.1,"peakRssMB":1843.1}
+{"config":"pos1300","round":1,"trial":1,"warmup":false,"startedAt":"2026-12-13T13:29:57.861Z","dataset":2,"recordIndex":222,"constructMs":658.2,"proveMs":13624.7,"signSendMs":428.8,"peakRssMB":1913.2}
