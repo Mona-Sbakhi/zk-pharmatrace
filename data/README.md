@@ -5,7 +5,7 @@ The experiments read two ARCOS transaction extracts. They are not part of this r
 | File | Records | Query Builder filters | Columns |
 |---|---|---|---|
 | `data/arcos_raw_sample.csv` | 1,889 | buyer state VT, buyer county Addison; molecule oxycodone; year 2016 | reporter_dea_no, buyer_dea_no, transaction_code, ndc_no, quantity, unit, transaction_date, transaction_id, buyer_state, buyer_county, reporter_state, drug_code, drug_name, product_name, ingredient_name |
-| `data/arcos_sample2_hydrocodone_wv.csv` | 6,278 | buyer state WV, buyer county Cabell (to be confirmed); molecule hydrocodone; year 2016 | transaction_id, reporter_dea_no, ndc_no, transaction_date, buyer_dea_no, quantity, drug_name |
+| `data/arcos_sample2_hydrocodone_wv.csv` | 6,278 | buyer state WV, buyer county Cabell; molecule hydrocodone; year 2016; no other filter (keep the 7 columns listed) | transaction_id, reporter_dea_no, ndc_no, transaction_date, buyer_dea_no, quantity, drug_name |
 
 SHA-256 of the files used in the paper, to check that a new download matches:
 
