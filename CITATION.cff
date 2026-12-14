@@ -1,24 +1,14 @@
 cff-version: 1.2.0
-message: >-
-  If you use this software, please cite it as below. Before publishing,
-  set the `repository-code` field to the actual GitHub URL, and once the
-  companion paper is accepted, add a `preferred-citation` block with the
-  journal/venue and DOI.
-title: "ZK-PharmaTrace: Privacy-Preserving Pharmaceutical Traceability on Mina Protocol"
+message: "If you use this software, please cite it as below."
+title: "ZK-PharmaTrace: Privacy-Preserving Pharmaceutical Event Reporting on Mina zkApps"
 type: software
 authors:
-  - family-names: Tabash
-    given-names: Majed
-    affiliation: "Faculty of Computer Engineering, Islamic University of Gaza"
   - family-names: Alsbakhi
     given-names: Mona
     affiliation: "Faculty of Computer Engineering, Islamic University of Gaza"
-  - family-names: AbuSamra
-    given-names: Aiman
-    affiliation: "Faculty of Computer Engineering, Islamic University of Gaza"
 license: MIT
-version: "1.0.0"
-date-released: "2026-08-11"
+version: "2.0.0"
+date-released: "2026-12-14"
 keywords:
   - zero-knowledge proofs
   - zk-SNARK

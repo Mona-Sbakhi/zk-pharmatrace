@@ -6,9 +6,11 @@ transaction's identity, expiry validity, and reporting-entity
 authorization without revealing the underlying fields — evaluated
 against real ARCOS controlled-substance transaction data.
 
-This repository is the synchronized reproducibility companion to the paper
-*"ZK-PharmaTrace"*. The final manuscript source, bibliography, compiled PDF,
-figures, code, datasets, and frozen measurements are included. It covers
+This repository is the reproducibility companion to the paper
+*"ZK-PharmaTrace"*. Code, experiment harnesses, raw per-trial logs, analysis
+scripts, and the generated result tables and figures are included; the
+manuscript itself and the ARCOS input files are not (see `data/README.md` for
+how to obtain the inputs). It covers
 encryption, IPFS storage, zk-SNARK proving/verification, the smart
 contract, and the security attack suite — the core implementation,
 experiment harnesses, archived measurements, and publication figures
@@ -104,12 +106,15 @@ ZK_PharmaTrace/
 ├── figures/                      # Publication PNGs + native Excel chart workbook
 ├── legacy/                       # Historical standalone ZkProgram ablations
 ├── lib/                          # Shared statistics helpers
-├── paper/                        # Final LaTeX, bibliography, compiled PDF
+├── analysis/                     # Python analysis of results/v2 (requirements.txt)
+├── paper/                        # Generated result tables (generated/) and figures (figures/)
 ├── results/
-│   ├── paper/                    # Frozen measurements used by the manuscript
+│   ├── paper/                    # Frozen measurements of the initial submission
+│   ├── v2/                       # Raw trial logs of the revised evaluation
 │   └── runs/                     # Fresh reproduction outputs
 ├── scripts/
-│   ├── build-paper.sh
+│   ├── run-revision-campaign.sh  # Runs every experiment of the revised evaluation
+│   ├── watchdog.mjs              # Restarts a stalled o1js prover run
 │   ├── recompute-dataset-stats.js
 │   └── reproduce-all.sh
 ├── tests/expiry-units.test.mjs   # Seconds/ms regression guard
@@ -121,16 +126,26 @@ The authoritative paper numbers are under `results/paper/`; fresh runs write to
 `results/runs/`. The publication PNGs are accompanied by `figures/ZK_PharmaTrace_Figure_Data_and_Charts.xlsx`, which contains the archived chart inputs, Excel formulas, and native editable charts for Fig3--Fig6. The frozen JSON files under `results/paper/` remain the measurement archive.
 
 
-## Building the manuscript
+## Revised evaluation (`results/v2`)
 
 ```bash
-bash scripts/build-paper.sh
+bash scripts/run-revision-campaign.sh
+```
+
+This runs the interleaved A/B/C sessions, the decomposition ladder, the
+parametric sweeps, the proof-enabled security suite, the full-extract
+registration and the non-ZK baseline under `scripts/watchdog.mjs`, and writes
+one log line per trial to `results/v2/`. Steps whose outputs exist are skipped,
+so an interrupted campaign can be restarted. The tables in `paper/generated/`
+and the figures in `paper/figures/` are produced from these logs by:
+
+```bash
+python3 -m venv analysis/.venv && analysis/.venv/bin/pip install -r analysis/requirements.txt
+analysis/.venv/bin/python analysis/analyze_v2.py
+analysis/.venv/bin/python analysis/write_numbers.py
 ```
 
 To edit or re-export Fig3--Fig6, open `figures/ZK_PharmaTrace_Figure_Data_and_Charts.xlsx` in Microsoft Excel. Each chart is linked to the displayed archived values/formulas; right-click a chart and choose **Save as Picture** to export a PNG using the manuscript filename.
-
-The build uses `paper/ZK_PharmaTrace_FINAL.tex`, `paper/references.bib`, and
-`figures/Fig1.png`/`Fig3.png`--`Fig6.png`.
 
 ## Security testing (`npm run exp4-security`)
 
@@ -239,6 +254,4 @@ MIT — see `LICENSE`.
 ## Citation
 
 If you use this code, please cite it — see `CITATION.cff` for the
-current citation metadata. `CITATION.cff` intentionally omits a
-`repository-code` URL and a `preferred-citation` for the paper until
-those are finalized; fill them in before publishing this repository.
+citation metadata.
