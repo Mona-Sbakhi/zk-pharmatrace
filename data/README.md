@@ -14,6 +14,6 @@ SHA-256 of the files used in the paper, to check that a new download matches:
 18bbc2a250b9f280e6ad4f5315cd70ffa0a725776e4074fd7daf219fdcfcd566  data/arcos_sample2_hydrocodone_wv.csv
 ```
 
-A new export may differ in row order or formatting and then has a different checksum; the record counts above should still match. The trial logs in `results/` refer to records only by their index in these files.
+A new export may differ in row order or formatting and then has a different checksum; the record counts above should still match. The trial logs in `results/` refer to records only by their index in these files, and the seeds reproduce the indices, not the records: the same records are selected only if your files match the checksums above. A re-export in a different row order selects different records with the same seeds.
 
 Publications using these data must cite them. The citation the portal asks for is: Evans, William N., Ethan M.J. Lieber, Rebecca Margolit, Brendan Perry, The Wilson Sheehan Lab for Economic Opportunities, and The Lucy Family Institute for Data and Society. ARCOS Individual Transaction Files, Version 1.0. South Bend, IN, 2023.

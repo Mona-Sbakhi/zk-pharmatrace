@@ -1,8 +1,11 @@
 # Figures
 
-`Fig1.png` is the conceptual requirements/technology diagram used in the manuscript.
-`Fig3.png`--`Fig6.png` are the publication PNGs used by the LaTeX source. `Fig2` is
-drawn directly in LaTeX/TikZ.
+These are the figures of the initially submitted manuscript. The revised
+paper's figures are `paper/figures/fig_*.pdf|eps|tiff`, produced from
+`results/v2/` by `analysis/analyze_v2.py`.
+
+`Fig1.png` is the conceptual requirements/technology diagram. `Fig3.png`--`Fig6.png`
+are the publication PNGs of that version. `Fig2` is drawn directly in LaTeX/TikZ.
 
 ## Editable chart source
 
