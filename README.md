@@ -43,6 +43,8 @@ before citing or extending results from this code.
   (see `docs/implementation-notes/network-timestamp.md`), so results
   are only guaranteed reproducible on the pinned version.
 - npm (ships with Node)
+- Python 3.14 (tested with 3.14.5) for the analysis scripts in `analysis/`;
+  package versions are pinned in `analysis/requirements.txt`
 - Optional, for `exp2-ipfs` and `end-to-end` only: a Pinata account and
   API JWT (see `.env.example`)
 
@@ -176,7 +178,7 @@ The tables in `paper/generated/`
 and the figures in `paper/figures/` are produced from these logs by:
 
 ```bash
-python3 -m venv analysis/.venv && analysis/.venv/bin/pip install -r analysis/requirements.txt
+python3.14 -m venv analysis/.venv && analysis/.venv/bin/pip install -r analysis/requirements.txt
 analysis/.venv/bin/python analysis/analyze_v2.py
 analysis/.venv/bin/python analysis/write_numbers.py
 ```

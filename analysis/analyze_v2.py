@@ -124,7 +124,7 @@ if abc_files:
 
     # LaTeX: descriptive table
     L = [r"\begin{tabular}{l r r r r r}", r"\toprule",
-         r"Circuit & Rows & Dataset & $n$ & Median [IQR] (ms) & CV (\%) \\", r"\midrule"]
+         r"Circuit & Rows & Dataset & $n$ & Median [Q1, Q3] (ms) & CV (\%) \\", r"\midrule"]
     for c in "ABC":
         for d in (1, 2):
             s = abc["cells"][f"{c}_D{d}"]
@@ -195,7 +195,7 @@ if runs:
     present = [k for k in order if k in agg]
     base = agg["T"]["stats"]["median"] if "T" in agg else None
     L = [r"\begin{tabular}{l r c r r r r}", r"\toprule",
-         r"Configuration & Rows & $\lceil\log_2\rceil$ & Compile (s) & Peak RSS (MB) & Median [IQR] (ms) & vs.\ T \\", r"\midrule"]
+         r"Configuration & Rows & $\lceil\log_2\rceil$ & Compile (s) & Peak RSS (MiB) & Median [Q1, Q3] (ms) & vs.\ T \\", r"\midrule"]
     for k in present:
         a = agg[k]; s = a["stats"]
         L.append(f"{labels[k]} & {a['rows']:,} & {a['domain']} & {a['compile_mean_s']:.1f} & {a['max_rss_mb_max']:,.0f} & "
@@ -259,7 +259,7 @@ if runs:
 
     # sweep table
     L = [r"\begin{tabular}{l r c r r r}", r"\toprule",
-         r"Sweep point & Rows & $\lceil\log_2\rceil$ & Compile (s) & Peak RSS (MB) & Median [IQR] (ms) \\", r"\midrule"]
+         r"Sweep point & Rows & $\lceil\log_2\rceil$ & Compile (s) & Peak RSS (MiB) & Median [Q1, Q3] (ms) \\", r"\midrule"]
     for title, pts, key in (("Poseidon chain, $k$ hashes", pos, "hashes"),
                             ("Authorization path, height $h_a$", auth, "authHeight"),
                             ("Event registry insert, height $h$", reg, "registryHeight")):
