@@ -7,8 +7,8 @@ authors:
     given-names: Mona
     affiliation: "Faculty of Computer Engineering, Islamic University of Gaza"
 license: MIT
-version: "2.0.0"
-date-released: "2026-12-14"
+version: "2.0.1"
+date-released: "2026-12-20"
 keywords:
   - zero-knowledge proofs
   - zk-SNARK

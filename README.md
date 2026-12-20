@@ -145,6 +145,20 @@ analysis/.venv/bin/python analysis/analyze_v2.py
 analysis/.venv/bin/python analysis/write_numbers.py
 ```
 
+The permutation tests, Hodges–Lehmann intervals, sensitivity analyses
+(leave-one-session-out; excluding proofs taken after a resumed session), the
+per-round model comparison and the stage-level security counts of the second
+revision are computed from the same logs by a separate script (added in
+version 2.0.1; Monte Carlo resampling uses a fixed seed):
+
+```bash
+analysis/.venv/bin/python analysis/revision_diagnostics.py
+```
+
+It writes `analysis/out/revision_diagnostics.json` and `.md`, and
+`paper/generated/numbers_rev2.tex`, `tab_abc_tests_rev2.tex` and
+`tab_security_rev2.tex`.
+
 To edit or re-export Fig3--Fig6, open `figures/ZK_PharmaTrace_Figure_Data_and_Charts.xlsx` in Microsoft Excel. Each chart is linked to the displayed archived values/formulas; right-click a chart and choose **Save as Picture** to export a PNG using the manuscript filename.
 
 ## Security testing (`npm run exp4-security`)
@@ -255,3 +269,5 @@ MIT — see `LICENSE`.
 
 If you use this code, please cite it — see `CITATION.cff` for the
 citation metadata.
+Releases are archived on Zenodo; https://doi.org/10.5281/zenodo.25182990
+always resolves to the latest version.

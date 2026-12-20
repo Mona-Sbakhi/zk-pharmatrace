@@ -1,0 +1,25 @@
+\begin{tabular}{l l l l c}
+\toprule
+ID & Scenario & Expected outcome & Recorded stage & Pass \\
+\midrule
+S01 & Valid event from an enrolled reporter & control: accepted; regulator decrypts and recomputes $C$ & accepted & 5/5 \\
+S02 & Same event re-reported with fresh nonce & registry non-membership fails & construction & 5/5 \\
+S03 & Accepted transaction sent again & rejected by the local ledger & submission & 5/5 \\
+S04 & Key not in the authorization tree & membership fails & construction & 5/5 \\
+S05 & Enrolled leaf index, attacker's key & membership fails & construction & 5/5 \\
+S06 & Enrolled key, different nullifier key & leaf binds $nk$ & construction & 5/5 \\
+S07 & Valid signature over another message & signature check fails & construction & 5/5 \\
+S08 & Expiry in the past & expiry check fails & construction & 5/5 \\
+S09 & Expiry date and slot disagree & date--slot binding fails & construction & 5/5 \\
+S10 & Threshold changed by the reporter & threshold-tree path fails & construction & 5/5 \\
+S11 & Quantity above threshold & control: accepted and flagged & accepted & 5/5 \\
+S12 & Ciphertext under a non-regulator key & key-hash equality fails & construction & 5/5 \\
+S13 & Different ciphertext offered off-chain & digest differs from the event's $h$ & detected (local check) & 5/5 \\
+S14 & One character of the proof altered & proof authorization rejected & submission & 5/5 \\
+S15a & Root update, regulator signature missing & account authorization fails & submission & 5/5 \\
+S15b & Root update, operator signature missing & account authorization fails & submission & 5/5 \\
+S15c & Root update naming another regulator key & regulator key check fails & construction & 5/5 \\
+S16 & Two honest reports against the same root & second rejected; accepted after re-proving & submission & 5/5 \\
+S17 & Quantity $\geq 2^{64}$ & \texttt{UInt64} range check in the client & input encoding (client) & 5/5 \\
+\bottomrule
+\end{tabular}
